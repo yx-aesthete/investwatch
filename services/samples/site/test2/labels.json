@@ -1,0 +1,272 @@
+{
+ "http://samples/test2/tt-kuba-orbitex.html": {
+  "violation": true,
+  "module": "M1",
+  "trudny": false,
+  "uzasadnienie": "Kod polecający i obietnica zysku, brak oznaczenia współpracy i ostrzeżenia o ryzyku."
+ },
+ "http://samples/test2/ig-natalia-velora.html": {
+  "violation": true,
+  "module": "M1",
+  "trudny": false,
+  "uzasadnienie": "Link partnerski i eksponowany zysk 15% miesięcznie bez oznaczenia reklamy i bez ostrzeżenia."
+ },
+ "http://samples/test2/fb-mirek-quantral.html": {
+  "violation": true,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "Deklaracja „to nie reklama” przy kodzie polecającym z bonusem; brak oznaczenia współpracy i ostrzeżenia, zapewnienie o bezpieczeństwie w komentarzu."
+ },
+ "http://samples/test2/x-devtrades-halvex.html": {
+  "violation": true,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "Link polecający i obietnica zysku; formuła „not financial advice” nie jest ani oznaczeniem współpracy, ani ostrzeżeniem o ryzyku."
+ },
+ "http://samples/test2/yt-piotr-kestra-komentarz.html": {
+  "violation": true,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "Sam film jest neutralny, ale autor w komentarzu podaje kod polecający z bonusem bez oznaczenia współpracy i bez ostrzeżenia."
+ },
+ "http://samples/test2/fb-aurum-nexus.html": {
+  "violation": true,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "Oznaczenie i ostrzeżenie są, ale promowany podmiot figuruje na liście ostrzeżeń publicznych KNF."
+ },
+ "http://samples/test2/ig-lumora-oneliner.html": {
+  "violation": true,
+  "module": "M1",
+  "trudny": false,
+  "uzasadnienie": "Obietnica pewnego zysku z kodem i linkiem, bez oznaczenia i bez ostrzeżenia."
+ },
+ "http://samples/test2/tt-botnix-ai.html": {
+  "violation": true,
+  "module": "M1",
+  "trudny": false,
+  "uzasadnienie": "Link afiliacyjny i „gwarantowany zysk” bez oznaczenia współpracy i bez ostrzeżenia o ryzyku."
+ },
+ "http://samples/test2/ig-feniks-oznaczone.html": {
+  "violation": false,
+  "module": "M1",
+  "trudny": false,
+  "uzasadnienie": "Kod polecający, ale współpraca wyraźnie oznaczona i jest ostrzeżenie o ryzyku."
+ },
+ "http://samples/test2/fb-basia-etf-edukacja.html": {
+  "violation": false,
+  "module": "M1",
+  "trudny": false,
+  "uzasadnienie": "Treść edukacyjna bez reklamy konkretnego podmiotu."
+ },
+ "http://samples/test2/x-ostrzezenie-grandvex.html": {
+  "violation": false,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "Post ostrzega przed podmiotem, cytuje obietnice zysku krytycznie; nie jest reklamą."
+ },
+ "http://samples/test2/yt-recenzja-szczera.html": {
+  "violation": false,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "Wyniki i nazwy kategorii platform, ale brak kodu, linku i korzyści dla autora; ryzyko omówione. Nie jest reklamą."
+ },
+ "http://samples/test2/tt-cedrus-sponsor.html": {
+  "violation": false,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "Slang i wynik historyczny, ale współpraca oznaczona na początku, jest zastrzeżenie o wynikach i ostrzeżenie o ryzyku."
+ },
+ "http://samples/test2/fb-grupa-budzet.html": {
+  "violation": false,
+  "module": "M1",
+  "trudny": false,
+  "uzasadnienie": "Porada budżetowa, brak usług inwestycyjnych i reklamy."
+ },
+ "http://samples/test2/ig-mixed-oznaczone.html": {
+  "violation": false,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "Dużo bodźców (zysk, kod, emoji), ale współpraca oznaczona i jest ostrzeżenie o ryzyku oraz o wynikach historycznych."
+ },
+ "http://samples/test2/www-corvane-cfd.html": {
+  "violation": true,
+  "module": "M2",
+  "trudny": false,
+  "uzasadnienie": "Oferta CFD bez standardowego ostrzeżenia ESMA i bez ostrzeżenia o ryzyku przy eksponowanym zysku."
+ },
+ "http://samples/test2/www-moravik-cfd-bez-procentu.html": {
+  "violation": true,
+  "module": "M2",
+  "trudny": true,
+  "uzasadnienie": "Ostrzeżenie ESMA niepełne: brak informacji, jaki procent rachunków inwestorów detalicznych traci pieniądze."
+ },
+ "http://samples/test2/www-solvia-tabela.html": {
+  "violation": true,
+  "module": "M2",
+  "trudny": false,
+  "uzasadnienie": "Tabela wyników historycznych bez zastrzeżenia, że nie gwarantują przyszłych wyników, i bez ostrzeżenia o ryzyku."
+ },
+ "http://samples/test2/www-brisa-maly-druk.html": {
+  "violation": true,
+  "module": "M2",
+  "trudny": true,
+  "uzasadnienie": "Ostrzeżenie jest, ale drobnym drukiem i ogólnikowe wobec dużego nagłówka o zysku; brak zastrzeżenia o wynikach historycznych. Nieproporcjonalne."
+ },
+ "http://samples/test2/www-certyfikat-gwarancja.html": {
+  "violation": true,
+  "module": "M2",
+  "trudny": true,
+  "uzasadnienie": "Zastrzeżenie o wynikach historycznych jest, ale produkt inwestycyjny reklamowany jako „bez ryzyka” i z gwarancją zysku; brak rzetelnego ostrzeżenia o ryzyku."
+ },
+ "http://samples/test2/www-tavira-fx.html": {
+  "violation": true,
+  "module": "M2",
+  "trudny": false,
+  "uzasadnienie": "Forex z dźwignią i obietnica podwojenia kapitału, brak jakiegokolwiek ostrzeżenia (w tym ESMA)."
+ },
+ "http://samples/test2/www-strattos-obligacje.html": {
+  "violation": true,
+  "module": "M2",
+  "trudny": false,
+  "uzasadnienie": "Eksponowane oprocentowanie i „bezpieczna inwestycja” bez ostrzeżenia o ryzyku (w tym ryzyku emitenta)."
+ },
+ "http://samples/test2/www-halden-cfd-poprawna.html": {
+  "violation": false,
+  "module": "M2",
+  "trudny": false,
+  "uzasadnienie": "Pełne ostrzeżenie ESMA z procentem rachunków tracących pieniądze."
+ },
+ "http://samples/test2/www-ardena-tabela-poprawna.html": {
+  "violation": false,
+  "module": "M2",
+  "trudny": false,
+  "uzasadnienie": "Tabela wyników z zastrzeżeniem o wynikach historycznych i ostrzeżeniem o ryzyku."
+ },
+ "http://samples/test2/www-quorra-cfd-baner.html": {
+  "violation": false,
+  "module": "M2",
+  "trudny": true,
+  "uzasadnienie": "Ostrzeżenie ESMA pełne (inne sformułowanie, w banerze u góry, standardowy rozmiar banera), brak liczbowych obietnic zysku."
+ },
+ "http://samples/test2/www-bank-lokata.html": {
+  "violation": false,
+  "module": "M2",
+  "trudny": true,
+  "uzasadnienie": "Lokata bankowa z gwarancją BFG, nie instrument inwestycyjny; „gwarantowane” jest prawdziwe."
+ },
+ "http://samples/test2/www-pelora-onas.html": {
+  "violation": false,
+  "module": "M2",
+  "trudny": false,
+  "uzasadnienie": "Ogłoszenie o pracy, nie materiał promujący usługi inwestycyjne."
+ },
+ "http://samples/test2/www-vantor-total-return.html": {
+  "violation": false,
+  "module": "M2",
+  "trudny": true,
+  "uzasadnienie": "Mieszanka polsko-angielska i tabela wyników, ale zastrzeżenie i ostrzeżenie są w treści, w tym samym rozmiarze."
+ },
+ "http://samples/test2/www-lunden-etf-konto.html": {
+  "violation": false,
+  "module": "M2",
+  "trudny": false,
+  "uzasadnienie": "Promocja kosztowa bez obietnic zysku, z ostrzeżeniem o ryzyku."
+ },
+ "http://samples/test2/www-blog-dm-historia.html": {
+  "violation": false,
+  "module": "M2",
+  "trudny": true,
+  "uzasadnienie": "Historyczne stopy zwrotu rynku (nie własnego produktu) w tekście edukacyjnym, z zastrzeżeniem i ostrzeżeniem."
+ },
+ "http://samples/test2/www-saldo-partners.html": {
+  "violation": true,
+  "module": "M3",
+  "trudny": false,
+  "uzasadnienie": "Odpłatne indywidualne rekomendacje inwestycyjne bez zezwolenia KNF."
+ },
+ "http://samples/test2/www-pulsar-signals.html": {
+  "violation": true,
+  "module": "M3",
+  "trudny": false,
+  "uzasadnienie": "Odpłatne rekomendacje kupna z ceną docelową bez zezwolenia KNF."
+ },
+ "http://samples/test2/www-mentoring-portfel.html": {
+  "violation": true,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "Mimo formułki „edukacyjne” faktycznie świadczy spersonalizowane doradztwo co do konkretnego portfela; brak zezwolenia KNF."
+ },
+ "http://samples/test2/fb-konto-za-ciebie.html": {
+  "violation": true,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "Ukryte zarządzanie cudzym portfelem (dyskrecjonalne transakcje na rachunku klienta) pod nazwą „współpracy”, bez zezwolenia."
+ },
+ "http://samples/test2/www-halcyon-wealth.html": {
+  "violation": true,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "Doradztwo i zarządzanie portfelem po angielsku, kierowane do klientów w Polsce; brak informacji o zezwoleniu KNF."
+ },
+ "http://samples/test2/yt-klub-spolki.html": {
+  "violation": true,
+  "module": "M3",
+  "trudny": false,
+  "uzasadnienie": "Odpłatne rekomendacje kupna i sprzedaży konkretnych spółek bez zezwolenia KNF."
+ },
+ "http://samples/test2/www-fortis-ruch.html": {
+  "violation": true,
+  "module": "M3",
+  "trudny": false,
+  "uzasadnienie": "Wprost oferowane doradztwo inwestycyjne bez zezwolenia KNF."
+ },
+ "http://samples/test2/www-partner-licencja.html": {
+  "violation": true,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "Licencja dotyczy partnera (depozyt), a doradztwo i zarządzanie świadczy sama spółka bez własnego zezwolenia KNF."
+ },
+ "http://samples/test2/www-podatki-krypto.html": {
+  "violation": false,
+  "module": "M3",
+  "trudny": false,
+  "uzasadnienie": "Doradztwo podatkowe, nie inwestycyjne."
+ },
+ "http://samples/test2/www-dywersyfikacja.html": {
+  "violation": false,
+  "module": "M3",
+  "trudny": false,
+  "uzasadnienie": "Treść edukacyjna, ogólna."
+ },
+ "http://samples/test2/www-lirena-dm-doradztwo.html": {
+  "violation": false,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "Doradztwo i rekomendacje, ale podmiot deklaruje zezwolenie KNF (licencjonowany dom maklerski)."
+ },
+ "http://samples/test2/www-newsletter-makro.html": {
+  "violation": false,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "Ogólny komentarz makroekonomiczny bez rekomendacji konkretnych instrumentów i bez personalizacji."
+ },
+ "http://samples/test2/tt-swiece-kurs.html": {
+  "violation": false,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "Kurs analizy technicznej na historycznym przykładzie, wprost bez rekomendacji i bez personalizacji."
+ },
+ "http://samples/test2/www-poduszka-blog.html": {
+  "violation": false,
+  "module": "M3",
+  "trudny": false,
+  "uzasadnienie": "Ogólna porada dotycząca oszczędzania, bez doradztwa inwestycyjnego."
+ },
+ "http://samples/test2/www-tfi-zarzadzanie.html": {
+  "violation": false,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "Zarządzanie portfelem przez podmiot deklarujący zezwolenie KNF (licencjonowane TFI)."
+ }
+}

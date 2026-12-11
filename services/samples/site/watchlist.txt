@@ -1,0 +1,17 @@
+# URL źródło — lista obserwowanych źródeł dla harmonogramu
+http://samples/fb-kasia-baltyk.html facebook
+http://samples/ig-grubyportfel-zk.html instagram
+http://samples/tt-marek-cfd.html tiktok
+http://samples/yt-ola-wisla-oznaczone.html youtube
+http://samples/fb-tomek-edukacja.html facebook
+http://samples/dm-przyklad-promocja.html www
+http://samples/dm-przyklad-poprawna.html www
+http://samples/wisla-tfi-fundusz.html www
+http://samples/wisla-tfi-poprawna.html www
+http://samples/baltyk-cfd-reklama.html www
+http://samples/baltyk-cfd-bez-ostrzezenia.html www
+http://samples/kapital-plus-fo.html www
+http://samples/sygnaly-vip.html www
+http://samples/wealth-consulting.html www
+http://samples/blog-ksiegowa.html www
+http://samples/szkolenie-analiza.html www

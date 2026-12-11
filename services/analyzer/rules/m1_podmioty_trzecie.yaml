@@ -1,0 +1,21 @@
+# Moduł 1: reklamy firm inwestycyjnych publikowane przez podmioty trzecie (finfluencerów).
+version: 1
+module: M1
+signals:
+  affiliate:
+    - '(\?|&)(ref|aff|affiliate|utm_source|partner|promo)=\w+'
+    - '\b(link\w*\s+(w\s+bio|afiliacyjn\w*|partnersk\w*|polecając\w*)|kod\w*\s+(promocyjn\w*|rabatow\w*|polecając\w*)|z\s+moim\s+kodem|bonus\w*\s+na\s+start)\b'
+    - '\b(z|przez|po|od)\s+(mojego|mój|moim)\s+(link\w*|kod\w*|poleceni\w*)'
+    - '\b(kod|kodem|kodu|code)\b\s*[:\-]?\s*(?-i:[A-Z][A-Z0-9]{3,})\b'
+    - '\b(link\s+in\s+(bio|description)|referral\s+(link|code)|use\s+my\s+(code|link)|my\s+link|link\w*\s+(w\s+opisie|w\s+komentarzu|pod\s+filmem))\b'
+  promotion:
+    - '\b(załóż\s+konto|otwórz\s+rachunek|zarejestruj\s+się|(?<!nie\s)polecam|sprawdź\s+(platformę|brokera)|kup\s+teraz|zacznij\s+inwestować)\b'
+    - '\b(dołącz\w*|wejdź|zapisz\s+się|sign\s+up|join\s+(now|us|here)|start\s+trading|register\s+now)\b'
+    - '\b(zakład\w*\s+konto|założ\w*\s+konto|otwier\w*\s+(konto|rachunek)|wpadajcie|wbijajcie|zgarnij\w*\s+bonus\w*)\b'
+  disclosure:
+    - '#?\b(reklama|współpraca\s+(reklamowa|płatna)|płatna\s+współpraca|materiał\s+sponsorowany|sponsorowane|ad)\b'
+    - '#(sponsored|sponsorowane|współpraca|wspolpraca|partner\w*|reklama|ad)\b'
+    - '\b(paid\s+partnership|sponsored\s+by|we\s+współpracy\s+z)\b'
+  # Kontekst finansowy: bez firmy z rejestru M1 dotyczy promocji tylko wtedy, gdy mowa o inwestowaniu.
+  finance:
+    - '\b(inwest\w*|broker\w*|rachun\w*\s+maklersk\w*|kont\w*\s+(inwestycyjn\w*|maklersk\w*|tradingow\w*)|trading\w*|trader\w*|forex|cfd|krypto\w*|crypto|bitcoin|akcj\w*|fundusz\w*|obligacj\w*|giełd\w*|zysk\w*|zarob\w*|zarabia\w*|dochod\w*|profit\w*|stop[aęy]\s+zwrotu|\d+\s?%|dźwigni\w*|lewar\w*|\+\s?\d[\d\s,.]*(zł|pln|k)\b)'

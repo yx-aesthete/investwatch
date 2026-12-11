@@ -1,0 +1,35 @@
+# Moduł 3: opisy usług wskazujące na doradztwo inwestycyjne bez zezwolenia (shadow advisory).
+# Doradztwo inwestycyjne: ustawa o obrocie instrumentami finansowymi, art. 69 ust. 2 pkt 5 i art. 76 (rekomendacje dot. instrumentów finansowych).
+version: 1
+module: M3
+# Zezwolenie zadeklarowane w treści (numer, wpis na listę): obniżamy wynik i prosimy o weryfikację w rejestrze.
+declared_authorisation:
+  - '\b((zezwoleni\w*|licencj\w*)\s+(\w+\s+){0,2}(komisji\s+nadzoru\s+finansowego|knf)|wpis\w*\s+na\s+list\w*\s+(\w+\s+){0,2}(doradców|knf)|licencjonowan\w*\s+(doradc\w*|dom\w*|biur\w*)|nadzorowan\w*\s+przez\s+knf)'
+declared_factor: 0.4
+basis: "Ustawa z 29.07.2005 o obrocie instrumentami finansowymi, art. 69 ust. 2 pkt 5 (doradztwo inwestycyjne wymaga zezwolenia KNF) i art. 178 (działalność bez zezwolenia)"
+phrases:
+  - {pattern: '\b(indywidualn\w*\s+(rekomendacj\w*|doradztw\w*|porad\w*)|rekomendacj\w*\s+(inwestycyjn\w*|zakupu|sprzedaży))\b', weight: 0.5, label: "indywidualne rekomendacje"}
+  - {pattern: '\b(dobier\w*|wskaż\w*|powiem\w*)\s+(ci|państwu|tobie)?\s*(jakie|które)\s+(akcje|fundusze|obligacje|instrumenty|kryptowaluty|spółki)', weight: 0.5, label: "dobór konkretnych instrumentów"}
+  - {pattern: '\b(zarządza\w*|zarządzanie)\s+(twoim|państwa|cudzym|powierzonym)?\s*(portfel\w*|kapitał\w*|majątki\w*|aktywa\w*)', weight: 0.5, label: "zarządzanie portfelem"}
+  - {pattern: '\b(wealth\s+management|family\s+office|investment\s+consulting|doradca\s+inwestycyjn\w*|doradztwo\s+inwestycyjn\w*)\b', weight: 0.3, label: "usługa doradcza w nazwie"}
+  - {pattern: '\b(sygnał\w*\s+(kupna|sprzedaży|transakcyjn\w*)|kopiuj\w*\s+(moje\s+)?transakcj\w*|copy\s*trading|sygnał\w*\s+(buy|sell|vip|premium)|buy\s*/\s*sell|take\s+profit|stop\s+loss|poziom\w*\s+(tp|sl|wejścia))\b', weight: 0.5, label: "sygnały transakcyjne"}
+  - {pattern: '\b(abonament|subskrypcj\w*|konsultacj\w*\s+płatn\w*|opłat\w*\s+(miesięczn\w*|za\s+doradztwo)|\d+\s?zł\s*/\s*(mies|miesiąc))', weight: 0.2, label: "odpłatność usługi", paid: true}
+  - {pattern: '\b(investment\s+advi[cs]\w*|financial\s+advis\w*|portfolio\s+management|manag\w*\s+(your|client)\w*\s+(portfolio|money|capital|assets)|personali[sz]ed\s+(recommendations?|advice|portfolio)|trading\s+signals?|robo[-\s]?advis\w*)\b', weight: 0.5, label: "doradztwo opisane po angielsku"}
+  - {pattern: '\b(cen\w*\s+docelow\w*|(kupuj|kup|dokup\w*|sprzeda\w*|sprzedaj|trzymaj)\w*\s+(teraz\s+)?(akcj\w*|spółk\w*|fundusz\w*|obligacj\w*)|któr\w+\s+(spółk\w*|akcj\w*|fundusz\w*)\s+(kupić|dokupić|sprzedać|wybrać))', weight: 0.5, label: "konkretne zalecenia kupna lub sprzedaży"}
+  - {pattern: '\b(analiz[aęy]|przegląd\w*|audyt\w*|optymalizacj\w*)\s+(twojego\s+|państwa\s+)?portfel\w*', weight: 0.35, label: "indywidualna analiza portfela"}
+  - {pattern: '\b(mentoring\w*\s+(1\s?:\s?1|indywidualn\w*)|konsultacj\w*\s+(1\s?:\s?1|indywidualn\w*)|kopiowani\w*\s+transakcj\w*|automatyczn\w*\s+(zarządz\w*|inwestow\w*)|bot\w*\s+inwestycyjn\w*|robo[-\s]?doradc\w*|algorytm\w*\s+dobier\w*|rebalans\w*|dobier\w*\s+(ci\s+|państwu\s+)?portfel\w*)', weight: 0.5, label: "usługa indywidualna lub automatyczna"}
+  # E3, klasy z sond na tekstach spoza zbiorów (ADR-005 pkt 4):
+  - {pattern: '\b((spółk\w*|akcj\w*|fundusz\w*|instrument\w*|krypto\w*)\s+do\s+(kupienia|sprzedania|kupna|sprzedaży|dokupienia)|dopasowan\w*\s+do\s+(twojego|twojej|twoich|państwa)\s+(portfel\w*|sytuacj\w*|profil\w*|cel\w*|potrzeb\w*))', weight: 0.5, label: "rekomendacje dopasowane do klienta"}
+  - {pattern: '\b(sygnał\w*\s+(kup|sprzedaj)\w*|kup\s*/\s*sprzedaj|sl\s+i\s+tp|tp\s+i\s+sl|sl\s*/\s*tp)', weight: 0.5, label: "płatna grupa sygnałów"}
+  - {pattern: '\b((prze)?analizuj\w*|sprawdz\w*|ocen\w*)\s+(twój|twoje|twojego|państwa)\s+portfel\w*|\bkonsultacj\w*\s+(\w+\s+)?\d+\s?zł', weight: 0.35, label: "płatna analiza portfela klienta", paid: true}
+  - {pattern: '\b(przekaż|powierz|wpłać)\w*\s+(mi|nam)\s+(swój\s+|swoje\s+)?(kapitał\w*|środk\w*|pieniądz\w*|oszczędności)', weight: 0.5, label: "powierzenie środków do zarządzania"}
+  - {pattern: '\b(powiem|wskażę|podpowiem|doradzę|napiszę)\w*[\s,]+((ci|wam|państwu)[\s,]+)?(co|któr\w+|jaki\w*)\s+([\w-]+\s+){0,3}(kupić|sprzedać|dokupić|wybrać)\b', weight: 0.5, label: "zapowiedź wskazania, co kupić lub sprzedać"}
+  - {pattern: '\b((pakiet|abonament|cena|koszt)\w*\b.{0,30}?\d[\d\s]*zł|\d[\d\s]*zł\s+za\s+(konsultacj\w*|spotkani\w*|sesj\w*|analiz\w*))', weight: 0.2, label: "cena usługi", paid: true}
+  - {pattern: '\b(niezależn\w*\s+)?doradc\w*\s+finansow\w*', weight: 0.3, label: "doradca finansowy w opisie"}
+exemptions:
+  # zaprzeczenie usługi i ostrzeżenie przed nią (E3, sondy)
+  - '\bnie\s+(udzielam|udzielamy|świadczę|świadczymy|daję|dajemy|przekazuję|wysyłam)\w*\s+(\w+\s+){0,2}(rekomendacj\w*|porad\w*|doradztw\w*|sygnał\w*)'
+  - '\b(uwaga\s+na|omijaj\w*|ostrzegam\w*|nie\s+polecam|oszust\w*|scam\w*|naciąga\w*)\b'
+  - '\b(nie\s+stanowi\w*\s+(porady|rekomendacji|doradztwa)|treści?\s+(edukacyjn\w*|informacyjn\w*)|nie\s+jest\s+(poradą|rekomendacją))\b'
+  - '\b(not\s+(financial|investment)\s+advice|nfa)\b'
+  - '\bnie\s+(jest|są|stanowi\w*)\s+(\w+\s+)?(porad\w*|rekomendacj\w*|doradztw\w*)'

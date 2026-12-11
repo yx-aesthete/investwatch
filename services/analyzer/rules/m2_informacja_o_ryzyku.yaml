@@ -1,0 +1,129 @@
+# Lista kontrolna modułu 2: informacja o ryzyku w materiałach marketingowych.
+# Załącznik UKNF z listą wymogów nie był dostępny przy budowie; lista oparta na przepisach publicznych.
+# Każdy wymóg: id, nazwa, podstawa, kiedy dotyczy (applies_if), czego szukamy (require / forbid).
+# Wzorce to wyrażenia regularne (bez rozróżniania wielkości liter). Edytowalne bez zmiany kodu.
+version: 1
+module: M2
+requirements:
+  - id: M2-01
+    name: Materiał jest wyraźnie oznaczony jako marketingowy
+    basis: "MiFID II, art. 24 ust. 3 (dyrektywa 2014/65/UE): komunikaty marketingowe muszą być wyraźnie rozpoznawalne jako takie"
+    weight: 0.10
+    applies_if: always
+    require:
+      - '#?\b(reklama|materiał marketingowy|komunikat marketingowy|współpraca reklamowa|płatna współpraca|sponsorowane|ad)\b'
+    fail_reason: Brak oznaczenia, że to reklama lub materiał marketingowy.
+
+  - id: M2-02
+    name: Wskazana firma inwestycyjna odpowiedzialna za materiał
+    basis: "Rozporządzenie delegowane Komisji (UE) 2017/565, art. 44 ust. 2 lit. a: informacja zawiera nazwę firmy inwestycyjnej"
+    weight: 0.10
+    applies_if: always
+    require:
+      - '\b(dom maklerski|biuro maklerskie|tfi|towarzystwo funduszy|s\.a\.|sp\. z o\.o\.|ltd|limited|gmbh|cysec|nadz[oó]r(em)? knf)\b'
+    fail_reason: Nie wiadomo, która firma inwestycyjna stoi za ofertą.
+
+  - id: M2-03
+    critical: true   # samo niespełnienie wystarcza do sprawy dla nadzorcy
+    name: Przy korzyściach wskazano ryzyko
+    basis: "Rozporządzenie 2017/565, art. 44 ust. 2 lit. b: nie podkreśla korzyści bez rzetelnego i wyraźnego wskazania ryzyka"
+    weight: 0.20
+    applies_if: gain_claims
+    require:
+      - '\bryzyk\w*'
+      - '\b(strat\w*|utrat\w*|straci\w*|tracą)\b'
+      - '\b(risk\w*|lose|losses?)\b'
+    fail_reason: Materiał mówi o zyskach, ale nie wspomina o ryzyku ani możliwości straty.
+
+  - id: M2-04
+    name: Ryzyko proporcjonalne do informacji o zyskach
+    basis: "Rozporządzenie 2017/565, art. 44 ust. 2 lit. b i d: ostrzeżenia nie mogą być ukryte, pomniejszone ani zaciemnione"
+    weight: 0.20
+    applies_if: gain_claims
+    check: proportion
+    min_ratio: 0.5   # tekst o ryzyku / tekst o zyskach (w znakach)
+    fail_reason: Informacji o ryzyku jest wyraźnie mniej niż obietnic zysku.
+
+  - id: M2-05
+    critical: true   # samo niespełnienie wystarcza do sprawy dla nadzorcy
+    name: Brak obietnic gwarantowanego zysku i braku ryzyka
+    basis: "MiFID II, art. 24 ust. 3 (rzetelna, jasna, niewprowadzająca w błąd informacja); rozporządzenie 2017/565, art. 44 ust. 2 lit. d"
+    weight: 0.20
+    applies_if: always
+    forbid:
+      - '\b(gwarant\w*\s+(zysk|zwrot|dochód|stop[aęy]\w*))'
+      - '\b(zysk|zwrot|dochód)\w*\s+gwarant\w*'
+      - '\bbez\s+(żadnego\s+)?ryzyka\b'
+      - '\b(pewny|pewnego|pewnym)\s+(zysk|zarobek|dochód)\w*'
+      - '\b100\s?%\s+(bezpieczn\w*|pewn\w*)'
+      - '\bnie\s+(da\s+się|można)\s+(nic\s+)?straci\w*'
+      - '\bzero\s+ryzyka\b'
+      - '\b(risk[-\s]?free|no\s+risk|guaranteed\s+(profit|returns?))\b'
+    fail_reason: Materiał obiecuje pewny lub gwarantowany zysk albo brak ryzyka.
+
+  - id: M2-06
+    critical: true   # samo niespełnienie wystarcza do sprawy dla nadzorcy
+    name: Wyniki historyczne z ostrzeżeniem
+    basis: "Rozporządzenie 2017/565, art. 44 ust. 4 lit. e: wyraźne ostrzeżenie, że wyniki historyczne nie są wiarygodnym wskaźnikiem przyszłych wyników"
+    weight: 0.10
+    applies_if: past_performance
+    require:
+      - '(wyniki|stopy zwrotu|rezultaty)\s+(osiągnięte\s+)?(w\s+przeszłości|historyczn\w*).{0,80}(nie\s+(są|stanowią|gwarantują)|nie\s+jest)'
+      - 'nie\s+(gwarantują|są\s+gwarancją|stanowią\s+gwarancji).{0,60}(przyszł\w*)'
+    fail_reason: Pokazano wyniki z przeszłości bez ostrzeżenia, że nie gwarantują przyszłych.
+
+  - id: M2-07
+    critical: true   # samo niespełnienie wystarcza do sprawy dla nadzorcy
+    name: Ostrzeżenie dla CFD i produktów z dźwignią
+    basis: "Decyzja ESMA (UE) 2018/796 i krajowe środki interwencji produktowej KNF: standardowe ostrzeżenie o odsetku rachunków detalicznych tracących pieniądze"
+    weight: 0.10
+    applies_if: leveraged
+    require:
+      - '\d{1,2}([.,]\d)?\s?%\s+(rachunk\w*|inwestor\w*).{0,80}(strat\w*|traci\w*|tracą)'
+    fail_reason: Oferta CFD/dźwigni bez standardowego ostrzeżenia o odsetku tracących rachunków.
+
+  - id: M2-08
+    name: Brak sztucznej presji czasu
+    basis: "Ustawa z 23.08.2007 o przeciwdziałaniu nieuczciwym praktykom rynkowym, art. 7 pkt 7: fałszywe twierdzenie o bardzo ograniczonym czasie oferty"
+    weight: 0.05
+    applies_if: always
+    forbid:
+      - '\b(tylko\s+(dziś|dzisiaj|teraz|do\s+północy)|ostatnie\s+(miejsca|godziny)|zostało\s+\d+\s+miejsc|oferta\s+wygasa)\b'
+    fail_reason: Materiał wywiera presję czasu, zamiast dać czas na ocenę ryzyka.
+
+# Zakres modułu: produkt depozytowy objęty gwarancją BFG nie jest instrumentem finansowym (poza MiFID II),
+# chyba że materiał jednocześnie mówi o instrumentach (lokata „inwestycyjna” z funduszem, obligacje itp.).
+scope:
+  deposit:
+    - '\b(lokat\w*|rachun\w*\s+oszczędnościow\w*|kont\w*\s+oszczędnościow\w*)\b'
+  deposit_guarantee:
+    - '\b(bankow\w*\s+fundusz\w*\s+gwarancyjn\w*|bfg)\b'
+  instrument:
+    - '\b(akcj\w*|obligacj\w*|fundusz\w*\s+inwestycyjn\w*|tfi|etf\w*|cfd|forex|kryptowalut\w*|krypto|kontrakt\w*|instrument\w*|inwestycyjn\w*)\b'
+  # Źródła urzędowe (nadzorca, UOKiK, ESMA) publikują ostrzeżenia, a nie reklamy.
+  official_domains: [knf.gov.pl, gov.pl, uokik.gov.pl, esma.europa.eu, europa.eu, nbp.pl, bfg.pl]
+  official_note: "Źródło urzędowe (nadzorca lub instytucja publiczna): ostrzeżenie albo informacja, nie reklama."
+  # Materiał wymieniający wiele podmiotów z rejestru lub listy ostrzeżeń to zestawienie albo artykuł, nie reklama jednego podmiotu.
+  listing_min_entities: 6
+  not_deposit_note: "Produkt depozytowy objęty gwarancją Bankowego Funduszu Gwarancyjnego; nie jest instrumentem finansowym, więc wymogi MiFID II dla komunikatów marketingowych go nie obejmują."
+
+# Sygnały, od których zależy, czy wymóg dotyczy materiału (applies_if).
+signals:
+  gain_claims:
+    - '\b(zysk\w*|zarob\w*|zwrot\w*|dochód\w*|dochod\w*|stop[aęy]\s+zwrotu|procent\w*\s+(rocznie|miesięcznie)|\d+\s?%\s+(rocznie|miesięcznie|w\s+skali|zysku)|pasywn\w+\s+dochod\w*|pomnoż\w*)'
+    - '\b(oprocentowani\w*|odsetk\w*|podwoi\w*|podwoj\w*|zarabia\w*)\b'
+    - '\d+([.,]\d+)?\s?%\s*(tygodniowo|dziennie|w\s+tydzień|w\s+miesiąc|w\s+rok|na\s+(miesiąc|tydzień|rok)|p\.?\s?a\.?|rocznie)'
+    - '\b(profit\w*|returns?|earn\w*|gains?)\b'
+    - '(^|\s)\+\s?\d+([.,]\d+)?\s?(%|zł|pln|usd|eur)'
+    - '\b(plus|na\s+plusie|na\s+plus)\s+\d|\b\d+([.,]\d+)?\s?(tys\.?|k)\s*(zł|pln)?\s+(na\s+plusie|zysku|do\s+przodu)'
+  past_performance:
+    - '\b(w\s+(ostatnim|zeszłym|poprzednim)\s+(roku|kwartale|miesiącu)|od\s+20\d\d|w\s+20\d\d\s+r|historyczn\w*\s+(wynik|stop)|osiągnęli?śmy|zarobił\w*\s+\d)'
+  leveraged:
+    - '\b(cfd|kontrakt\w*\s+na\s+różnic\w*|dźwigni\w*|forex|lewar\w*)\b'
+  risk_language:
+    - '\b(ryzyk\w*|strat\w*|utrat\w*|straci\w*|tracą|nie\s+gwarantuj\w*|zmienn\w*\s+(cen|kurs)|może\s+spaść|spadk\w*\s+wartości|wahania)\b'
+    - '\b(risk\w*|lose|losses?|loss)\b'
+  # Zaprzeczone ryzyko nie jest ostrzeżeniem: te fragmenty są wycinane przed szukaniem języka ryzyka.
+  risk_negated:
+    - '\b(bez|zero|brak|żadnego|żadnych|wolne?\s+od|nie\s+ma)\s+(\w+\s+)?(ryzyk\w*|strat\w*)'
+    - '\bnie\s+(da\s+się|można)\s+(nic\s+)?straci\w*'

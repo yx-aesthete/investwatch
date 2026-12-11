@@ -1,0 +1,4670 @@
+{
+ "_opis": "Lista ostrzeżeń publicznych KNF (dane publiczne), zaimportowana skryptem scripts/knf_lista_ostrzezen.py.",
+ "_zrodla": [
+  "https://www.knf.gov.pl/dla_konsumenta/ostrzezenia_publiczne"
+ ],
+ "_pobrano": "2026-11-21T14:11:30+00:00",
+ "lista_ostrzezen": [
+  {
+   "name": "24xforex.com",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "42-financial.com",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "420 Tech Paulina Kurpiel",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "REGON 140470817",
+   "prosecutor": "Dolnośląski Wydział Zamiejscowy Departamentu ds. Przestępczości Zorganizowanej i Korupcji Prokuratury Krajowej we Wrocławiu"
+  },
+  {
+   "name": "A & J Inwestycje Jacek Suhak",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 8371474334",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Abucoins",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000689296",
+   "prosecutor": "Prokuratura Okręgowa w Poznaniu"
+  },
+  {
+   "name": "ACM Alpha Consulting Management AG",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "ACM Alpha Consulting Management EST",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Acme Partners",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000300210",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "ADA Express",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000924462 NIP 7011053452",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Adam Kowieski",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 5372455219 REGON 146589258",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Adam Wiktor Sz",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "ADVICE Łukasz Goławski",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "NIP 5372358284",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Aforti Finance SA",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000436229 NIP 5252540891 REGON 146346308",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "AIC CAPITAL",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000610406",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "AIM Jarosław Mirż",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 8981968589 REGON 382243353",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Akcja Złota SA",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 99 ustawy o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych. Zawiadomienie złożone przez UKNF",
+   "ids": "KRS 0000843564",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Akselinvest",
+   "aliases": [
+    "Orlentrend",
+    "Stone Capitals",
+    "Stonecapitals",
+    "akselinvest.pro",
+    "orlentrend.com",
+    "orlentrend.net",
+    "stonecapitals.com",
+    "stonecoin.biz"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Alcon Pro",
+   "aliases": [
+    "favortrades.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Alkor Trade",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000371362",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie (sprawa przekazana do Prokuratury Okręgowej w Ostrołęce)"
+  },
+  {
+   "name": "allfinagroup.pro",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Allianz Market",
+   "aliases": [
+    "allianzmarket.com"
+   ],
+   "reason": "Zawiadomienie z art.178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce.",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Alpha Advanced Innovation",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Alpha Finex",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Alps Markets",
+   "aliases": [
+    "alpsmarkets.com"
+   ],
+   "reason": "Zawiadomienie z art.178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Altavics Group",
+   "aliases": [
+    "altavicsgroup.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "AM-Szmaragd",
+   "aliases": [
+    "Agencja Maklerska Szmaragd",
+    "am-szmaragd.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Ambersgate Global",
+   "aliases": [
+    "ambersgate-global.digital",
+    "ambersgate-global.ltd",
+    "ambersgate-global.org",
+    "ambersgate.global",
+    "ambersgate.net",
+    "ambersgateglobal.net",
+    "amersgate.ltd"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Amethyst UE",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000750733",
+   "prosecutor": "Prokuratura Rejonowa dla Wrocławia Stare Miasto"
+  },
+  {
+   "name": "Ami Solutions",
+   "aliases": [
+    "ami-solution.net",
+    "amisolutions.co"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Amvikta",
+   "aliases": [
+    "Bull & Bear Trading Group",
+    "FeatureWiseInvest",
+    "bnbtgroup.com",
+    "fwi-solution.org",
+    "fwisolutions.com",
+    "fwisolutions.net"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "AN Doradztwo i Szkolenia Adam Nożykowski",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 4 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 5681387881",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "ancorc.com",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Anderson Holding",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 99 ust. 2a w zw. z art. 99 ust. 1 pkt 1 i 2 ustawy o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000416988",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Anderson Holding Polska",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 3 w zw. z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000416988",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Androbayt Polska",
+   "aliases": [
+    "bitmaszyna.pl"
+   ],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000326213",
+   "prosecutor": "Prokuratura Okręgowa w Toruniu"
+  },
+  {
+   "name": "Andrzej Gasidło",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6692027112",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Andrzej Kurek AK-INVEST",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 4 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 7831635302",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "ANDRZEJ RYĆ",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 89 ust. 1 pkt 4 w związku z art. 4 ust. 1 pkt 1 ustawy o dystrybucji ubezpieczeń. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 9460001425",
+   "prosecutor": "Prokuratura Rejonowa Warszawa Śródmieście-Północ"
+  },
+  {
+   "name": "Anna Rzońca-Majdańska",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 7471256197",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Anna Tomaszewska Doradztwo i Pośrednictwo Ubezpieczeniowo-Finansowe",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6720010076 REGON 331398851",
+   "prosecutor": "Prokuratura Rejonowa w Białogardzie"
+  },
+  {
+   "name": "Antoni Gburek",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 4 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 5482595200",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Apex Fin. Bank",
+   "aliases": [
+    "apexfinbgw.sbs"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Rejonowa Warszawa–Śródmieście"
+  },
+  {
+   "name": "Apptrader",
+   "aliases": [
+    "apptrader.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Aqua Trade",
+   "aliases": [
+    "aquatrade.cc",
+    "aquatrade.ws"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Arbitrage Dividend Fund",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 287 ust. 2 w zw. z ust. 1 ustawy o funduszach inwestycyjnych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000983671",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Arionn Investment",
+   "aliases": [],
+   "reason": "Zwiadomienia z art. 178 w zw. z art. 69 ust. 2 pkt 6 w zw. z art. 72 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000467068",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Artur Pawlęga",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 7962512439",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Ascot Finance SA",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000620545",
+   "prosecutor": "Prokuratura Okręgowa w Częstochowie"
+  },
+  {
+   "name": "ASI AIM Investment Fund SA",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 296 ust. 1 i 2 ustawy o funduszach inwestycyjnych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0001179767",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Asset Group",
+   "aliases": [
+    "assetgroup.cc",
+    "assetgroup.io",
+    "finlay.capital",
+    "finlay.cc",
+    "finlay.io"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmioty nie są zarejestrowane w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Atlantic Comium",
+   "aliases": [
+    "atlantic-comium.tech",
+    "atlanticcomium.org"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Atlantic Global Asset Management SA",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Aurum Neo-Bank",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0001117211",
+   "prosecutor": "Prokuratura Rejonowa Warszawa Śródmieście-Północ"
+  },
+  {
+   "name": "Autoken P.S.A",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 287 ustawy o funduszach inwestycyjnych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000966602",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Aventis Capital Trading",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1, 2 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Baltic Bridge Investment",
+   "aliases": [
+    "bbi-lmtd.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Bamboozle Group",
+   "aliases": [
+    "celineinvest.pro"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Bank Expresse Finances",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Bank Gorzów SA",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Rejonowa w Gorzowie Wielkopolskim"
+  },
+  {
+   "name": "Bank Gospodarczy",
+   "aliases": [
+    "home.gospodarczyb.com",
+    "home.gospodarczybk.com"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Barclay Stone",
+   "aliases": [
+    "br-stone.net",
+    "br-stone.online",
+    "trade.br-stone.club"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Bartosiak” Michał Bartosiak",
+   "aliases": [
+    "Bartosiak"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie kierowane przez UKNF.",
+   "ids": "NIP 1251300119",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie (sprawa przekazana do Prokuratury Regionalnej w Warszawie)"
+  },
+  {
+   "name": "bbanc.com",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "BeAlgo",
+   "aliases": [
+    "algotechs.com",
+    "bealgo.com"
+   ],
+   "reason": "Zawiadomienie z art.178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "beatcoin.pl",
+   "aliases": [
+    "coinbe.net"
+   ],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000668333",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "beaumont.com.co",
+   "aliases": [],
+   "reason": "Zawiadomienie z w art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Best Communications",
+   "aliases": [
+    "irotradex.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Bevas Bank Limited Polska",
+   "aliases": [
+    "bevas-pl.com"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Rejonowa Warszawa-Śródmieście"
+  },
+  {
+   "name": "BGS Financial Management Bartosz Grosicki",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6572851699",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "binarino.com",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Binvesting",
+   "aliases": [
+    "binvesting.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2, 3, 4 oraz 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie (sprawa przekazana do Prokuratury Okręgowej w Toruniu)"
+  },
+  {
+   "name": "Birdie Yas Insurance",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 430 ust. 1 w zw. z art. 430 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Rejonowa Warszawa-Śródmieście w Warszawie"
+  },
+  {
+   "name": "BitBay",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000373405",
+   "prosecutor": "Prokuratura Okręgowa w Katowicach"
+  },
+  {
+   "name": "Bitelon",
+   "aliases": [
+    "bitelon.com"
+   ],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000513619",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "BitMarket24",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000500891",
+   "prosecutor": "Prokuratura Okręgowa w Krakowie"
+  },
+  {
+   "name": "Biuro Maklerskie Alior Bank SA",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi - (wyłącznie w związku z podejrzeniem pomocnictwa osobom trzecim do wykonywania czynności w zakresie obrotu instrumentami finansowymi bez zezwolenia KNF polegających na zarządzaniu portfelami instrumentów finansowych",
+   "ids": "KRS 0000305178",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Biuro Pro Finanse Krzysztof Banaszak",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6961022454",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Blitz Finance",
+   "aliases": [
+    "blitz365finance.org"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Bloomfx",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000491536",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Blue Lion",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000472547",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Blue Sky Trade",
+   "aliases": [
+    "tradereu.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Blue Sky Trade Services",
+   "aliases": [
+    "tradereu.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Bogdan Biedroń",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "REGON 240489452",
+   "prosecutor": "Dolnośląski Wydział Zamiejscowy Departamentu ds. Przestępczości Zorganizowanej i Korupcji Prokuratury Krajowej we Wrocławiu"
+  },
+  {
+   "name": "Bon Belweder",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000628950",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "BP Remit",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "BPH Towarzystwo Funduszy inwestycyjnych",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 296 ust. 1 ustawy o funduszach inwestycyjnych. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Bright Space",
+   "aliases": [
+    "bilancegroup.co",
+    "capitalprotrade.com",
+    "cryptotradecorp.co",
+    "cryptotradecorp.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmioty nie są zarejestrowane w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Brikanta",
+   "aliases": [
+    "fxinvestbank.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "BTCDuke",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000574049",
+   "prosecutor": "Prokuratura Okręgowa w Toruniu"
+  },
+  {
+   "name": "BTM INVEST Wojciech Połoczański",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6692445045",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Bulls&Bears Trades",
+   "aliases": [
+    "bullsbearstrades.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmioty nie są zarejestrowane w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Butrans",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000663054",
+   "prosecutor": "Prokuratura Krajowa"
+  },
+  {
+   "name": "C&A Kapitał",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000505547",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Canapharm P.S.A",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 99 ust. 1 pkt 3 ustawy o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz spółkach publicznych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000966477",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Capital Direct",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000461607",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Capital Letter",
+   "aliases": [
+    "brightfinance.co"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmioty nie są zarejestrowane w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Capital Mog Co",
+   "aliases": [
+    "londontrade.exchange",
+    "swisstrade.exchange"
+   ],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmioty nie są zarejestrowane w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Capital Systematics",
+   "aliases": [
+    "cap-crm.org"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "CBS Market",
+   "aliases": [
+    "cbsmarket.co"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2, 4 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Cbtrex",
+   "aliases": [
+    "cbtrex.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "CERTO Kancelaria M. Janowicz",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "1. KRS 0000399383 2. KRS 0000544100 3. KRS 0000874075 4. KRS 0000896090",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Cezar Grupa",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000529535",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "CFD 1000",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "CFD Capital-Invest",
+   "aliases": [
+    "Capital-Invest",
+    "capital-invest.world",
+    "cfd.capital-invest.world"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "cfd.capital-trust.co.uk",
+   "aliases": [
+    "capital-trust.co.uk",
+    "capital-trust.ltd"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "CFG Polska",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000715304",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Chmielewski Investments",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000696427",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Chrześcijańska Wspólnota Edukacyjno-Inwestycyjna",
+   "aliases": [
+    "kupweksel.pl"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000525329",
+   "prosecutor": "Prokuratura Okręgowa w Rzeszowie"
+  },
+  {
+   "name": "Cintaf Polska",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 430 ust. 1 w zw. z art. 430 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000683202",
+   "prosecutor": "Prokuratura Rejonowa Warszawa-Mokotów w Warszawie"
+  },
+  {
+   "name": "Ciuba & Partnerzy Kancelaria Finansowa",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000545586",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "CK Investments 2",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 i 3 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF",
+   "ids": "KRS 0000834976",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "CK Money",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 i 3 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF",
+   "ids": "KRS 0000607348",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Clear Hands Bt",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 3 w zw. z ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Clear Media",
+   "aliases": [
+    "trademarkets.exchange"
+   ],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmioty nie są zarejestrowane w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Coinroom",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000621487",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Colorfull Management",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 59i ustawy o kredycie konsumenckim. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Rejonowa Warszawa-Śródmieście"
+  },
+  {
+   "name": "Comfort Capital",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000363926",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Commerzgroup International",
+   "aliases": [
+    "handelpro.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Company Cubic Services",
+   "aliases": [
+    "glob-markets.pro"
+   ],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Compass Money",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 w zw. z art. 171 ust. 3 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000479887",
+   "prosecutor": "Prokuratura Okręgowa w Legnicy"
+  },
+  {
+   "name": "Conor Capital Invest",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000459334",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Copernicus Securities SA",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 1, w zw. z art. 69 ust. 2 pkt 5 ustawy o obrocie instrumentami finansowymi (wyłącznie w zakresie wykonywania czynności doradztwa inwestycyjnego bez zezwolenia KNF w okresie od lipca 2018 r. do kwietnia 2019 r.). Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000249524",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Coverdeal Holdings",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000550215 (Coverdeal Holdings Limited sp. z o.o. Oddział w Polsce)",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "CPC International Group",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000632270",
+   "prosecutor": "Dolnośląski Wydział Zamiejscowy Departamentu ds. Przestępczości Zorganizowanej i Korupcji Prokuratury Krajowej we Wrocławiu"
+  },
+  {
+   "name": "Credit Royal",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000428199",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "croowdfund.pl",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 oraz pkt 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000621124",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Crowd Tech",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Crowder SA",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 37 i 38 ustawy o finansowaniu społecznościowym dla przedsięwzięć gospodarczych i pomocy kredytobiorcom. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0001062041",
+   "prosecutor": "Prokuratura Okręgowa w Białymstoku"
+  },
+  {
+   "name": "Crystal Invest Corporation",
+   "aliases": [
+    "thecrystalcorp.co",
+    "thecrystalcorp.com",
+    "thecrystalcorp.link",
+    "thecrystalcorp.trade"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "CurrencyApi",
+   "aliases": [
+    "bitmaszyna.pl"
+   ],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Toruniu"
+  },
+  {
+   "name": "CzappHF",
+   "aliases": [
+    "czapphf.com",
+    "theczapp.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Dacota Architekt Finansowy Paweł Woźnicki",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "REGON 473302980",
+   "prosecutor": "Dolnośląski Wydział Zamiejscowy Departamentu ds. Przestępczości Zorganizowanej i Korupcji Prokuratury Krajowej we Wrocławiu"
+  },
+  {
+   "name": "Damian Cęcelewski",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 4 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 5691761743",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Dariusz Nadolski",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 7962652040 REGON 367892126",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Dariusz Petridis Expensis",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 5251073051",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Dariusz Wegner",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6652774050 REGON 301052225",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Dawid Zbiżek \"E-Prepaid",
+   "aliases": [
+    "E-Prepaid"
+   ],
+   "reason": "Postępowanie w sprawie o czyn z art. 150 ust. 1 ustawy o usługach płatniczych. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "NIP 7922305504",
+   "prosecutor": "Prokuratura Okręgowa w Rzeszowie"
+  },
+  {
+   "name": "Depaho",
+   "aliases": [
+    "pl.fxgm.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Dgtmarket",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "1. KRS 0000520326 2. Company no. 11332321 - https://beta.companieshouse.gov.uk",
+   "prosecutor": "Prokuratura Okręgowa w Gdańsku"
+  },
+  {
+   "name": "Digital Market",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "1. KRS 0000520326 2. Company no. 11332321 - https://beta.companieshouse.gov.uk",
+   "prosecutor": "Prokuratura Okręgowa w Gdańsku"
+  },
+  {
+   "name": "Direct Financial Services Poland",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 89 ust. 1 pkt 1 ustawy o dystrybucji ubezpieczeń. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000366785",
+   "prosecutor": "Prokuratura Rejonowa Warszawa-Ochota"
+  },
+  {
+   "name": "DKBR Daniel Lecko",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 9511929285",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Dom Finansowo-Inwestycyjny Filar",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 i 3 Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000521795",
+   "prosecutor": "Prokuratura Okręgowa w Gdańsku"
+  },
+  {
+   "name": "Domking Capital",
+   "aliases": [
+    "domking-capital.com",
+    "domkingcapitalltd.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Donnybrook Consulting",
+   "aliases": [
+    "absystem.cc",
+    "absystem.pro",
+    "absystem.trade",
+    "absystem.world",
+    "eurofx.trade",
+    "neotrade.pro",
+    "ofxb.io",
+    "onyxprofit.cc",
+    "onyxprofit.com",
+    "onyxprofit.pro",
+    "optimarket.co",
+    "optimarket.trade"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Doradztwo Finansowe Magdalena Fabiańska",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6661486221",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "dowmarkets.com",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "DreamFactory Solutions",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Rejonowa Radom-Wschód w Radomiu"
+  },
+  {
+   "name": "Dristor Solutions",
+   "aliases": [
+    "interactive-trade.net",
+    "interactivetrade.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Dziesiątka Finanse SA",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0001022551",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "E-BUSINESS PARTNER",
+   "aliases": [
+    "kantor.pl"
+   ],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000243555",
+   "prosecutor": "Prokuratura Rejonowa Warszawa-Ursynów w Warszawie"
+  },
+  {
+   "name": "edutrading.com",
+   "aliases": [],
+   "reason": "Zawiadomienie o podejrzeniu popełnienia przestępstwa z art. 178 w zw. z art. 79 ust. 1, 2a, 2b, 3 i 8a oraz w zw. z art. 69 ust. 2 pkt 5 i 6 ustawy o obrocie. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Effevervescent Group",
+   "aliases": [
+    "iconiccapital.world"
+   ],
+   "reason": "Zawiadomienie z art. 178w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "efxtrading.top",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Ekologiczna Elektrownia Wiatrowa 15",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 287 ustawy o funduszach inwestycyjnych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000572153",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Elit Group Bank",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Rejonowa Warszawa-Śródmieście"
+  },
+  {
+   "name": "ENDERG Szymon Lewandowski",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 8571934958",
+   "prosecutor": "Prokuratura Rejonowa Gryfice"
+  },
+  {
+   "name": "ENTER Marcin Żabiński",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 89 ust. 1 pkt 2 ustawy o dystrybucji ubezpieczeń. Zawiadomienie złożone przez UKNF",
+   "ids": "NIP 6652874627 REGON 321386471",
+   "prosecutor": "Prokuratura Okręgowa w Koninie"
+  },
+  {
+   "name": "ePłatności",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych (dotyczy działalności przedsiębiorcy jako biura usług płatniczych, spółka była wpisana do rejestru biur usług płatniczych w okresie od dnia 11 kwietnia 2018 r. do dnia 10 lipca 2019 r.). Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000655383",
+   "prosecutor": "Prokuratura Rejonowa w Wadowicach"
+  },
+  {
+   "name": "Equal Real Estate SA",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000699819",
+   "prosecutor": "Prokuratura Rejonowa Warszawa Śródmieście-Północ w Warszawie (sprawa przekazana do Prokuratury Okręgowej w Warszawie)"
+  },
+  {
+   "name": "ESTI Group",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Ethereal Group",
+   "aliases": [
+    "Aviz Group",
+    "Fintegral",
+    "avizgroup.world",
+    "fintegral.fund",
+    "fintegral.world",
+    "webtrader.fintegral.cloud"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Eubi Investments",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 5 oraz 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000485342",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Europejski Holding Inwestycyjny",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 99 ust. 1 pkt. 2 ustawy o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych. Przewodniczący KNF przystąpił do postępowania, które w zakresie czynu wskazanego zostało wszczęte przez p",
+   "ids": "KRS 0000770675",
+   "prosecutor": "Prokuratura Okręgowa w Gliwicach"
+  },
+  {
+   "name": "eurotradeinvest.live",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Everest Group” wykonujący",
+   "aliases": [
+    "Everest Group",
+    "everst.eu"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Ewa Miszewicz",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 9291002734",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "ewa-trading.com",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Ewelina Wdowiak",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6292148154",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "exbino.com",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Express Finance bank Polska SA",
+   "aliases": [
+    "expressfinancesbank.com"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 1 i 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "F.H.U. Arkadiusz Wasilewski",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 8421513965",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Family Office Center",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000542997",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Family Office s.c. Joanna Lipińska",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 4 ustawy obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 5272797340",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Fanconic Group",
+   "aliases": [
+    "fanconicgroup.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Rejonowa Warszawa-Śródmieście"
+  },
+  {
+   "name": "Fast Invest",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie (sprawa przekazana do Prokuratury Okręgowej w Siedlcach)"
+  },
+  {
+   "name": "FdxInvesting",
+   "aliases": [
+    "InvestingFDX",
+    "fdxinvesting.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Fenka Rafał Trytko",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 w zw. z ust. 3 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 7532325479",
+   "prosecutor": "Prokuratura Rejonowa w Nysie (sprawa przekazana do Prokuratury Okręgowej w Opolu)"
+  },
+  {
+   "name": "Ferpay",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 i 3 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie (sprawa przekazana do Prokuratury Okręgowej w Koszalinie)"
+  },
+  {
+   "name": "Fidelis Partners",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 4 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000718172",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Fidjus Bank",
+   "aliases": [
+    "www.fidjusbank"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Rejonowa Warszawa Śródmieście w Warszawie"
+  },
+  {
+   "name": "Fin Exchange",
+   "aliases": [
+    "finexchnge.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "finance-invest.org",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "financelinclcompany.com",
+   "aliases": [
+    "lincolnfin.online",
+    "lincolnfinaff.online",
+    "lincolnfinancialservicesltd.com",
+    "lincolnfinancialservicesltd.net",
+    "lincolnfinancialservicesltd.trade",
+    "lincolnfinancialservicesltd.vip"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Financial House",
+   "aliases": [
+    "jeton.com"
+   ],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Financial Intermediation Daniel Markowski",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 8431436634",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Finanse Tomasz Wiśniewski",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 5991889789 REGON: 381242535",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Finberg Group",
+   "aliases": [
+    "finberggroup.ltd"
+   ],
+   "reason": "Zawiadomienie z art.178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Fincloud",
+   "aliases": [
+    "fincloud.center"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Finero",
+   "aliases": [
+    "finero.co.uk"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "First Class Financial Group",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000414295",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Flinq Investment",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000697169",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Foksal Invest",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000499662",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "For Direct S.R.L. Przedstawicielstwo w Polsce",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Rejonowa w Białej Podlaskiej (sprawa przekazana do Prokuratury Regionalnej w Lublinie)"
+  },
+  {
+   "name": "Forex Network",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000571865",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Forex TB",
+   "aliases": [
+    "patronfx.com"
+   ],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Fortress Holdings",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 3 w zw. z ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Tarnowie"
+  },
+  {
+   "name": "foruscapital.ltd",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "FPCounsulting",
+   "aliases": [
+    "fpcounsultin.com",
+    "fpcounsulting.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Fraktal Trader",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Fraktal Trader S.C",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Fraktal Trader sp. z o.o. International",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot",
+   "ids": "KRS 0000729257",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "FSM Polska",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000242904",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "FT Szkolenia S.C",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "NIP 5482686807",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Fundico",
+   "aliases": [
+    "fundico.eu",
+    "prowizja24.pl",
+    "pskf.pl"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000831875",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie (sprawa przekazana do Prokuratury Rejonowej Warszawa Śródmieście-Północ)"
+  },
+  {
+   "name": "fundico.eu",
+   "aliases": [
+    "prowizja24.pl"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000375840",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie (sprawa przekazana do Prokuratury Rejonowej Warszawa Śródmieście-Północ)"
+  },
+  {
+   "name": "Fundusz Korona",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 i 3 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000598040",
+   "prosecutor": "Prokuratura Okręgowa w Lublinie"
+  },
+  {
+   "name": "Future Invest",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "FXBFI Broker Financial Invest",
+   "aliases": [
+    "101investing.com"
+   ],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "fxglobal24.com",
+   "aliases": [
+    "keyoption.com",
+    "keystock.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000576636",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "fximperium.com",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Galafee Financial Bank",
+   "aliases": [
+    "galafee.com"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Rejonowa Warszawa Śródmieście, w Warszawie"
+  },
+  {
+   "name": "Galaxy Trade",
+   "aliases": [
+    "galaxytrade.cc",
+    "galaxytrade.co",
+    "koleds.capitalmowertor.site"
+   ],
+   "reason": "Zawiadomienie z art.178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Galleri New Form",
+   "aliases": [
+    "timelessgallerygroup.com"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie (postępowanie zostało przekazane do Prokuratury Okręgowej w Kielcach) > (postępowanie zostało przekazane do Prokuratury Regionalnej w Białymstoku)"
+  },
+  {
+   "name": "Gates Investment Bank",
+   "aliases": [
+    "gatesib.com"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Rejonowa Warszawa-Ochota"
+  },
+  {
+   "name": "GCB London",
+   "aliases": [
+    "gcblondonltd.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 oraz 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "GCG International",
+   "aliases": [
+    "gcginternational.com",
+    "gcginternational.net",
+    "gcginternational.org"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 1 oraz ust. 2 pkt 2, 3 oraz 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "General Trading Company",
+   "aliases": [
+    "cfd.general-trading-company.io"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "generaltg.com",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Gerda Broker",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000455245",
+   "prosecutor": "Prokuratura Regionalna w Warszawie (sprawa przekazana do Prokuratury Okręgowej w Warszawie)"
+  },
+  {
+   "name": "GET-Z Edyta Torkandam-Zdziebiorska",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 5272343515",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Getin Premium Bank",
+   "aliases": [
+    "gpbbank.pl"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Rejonowa Warszawa-Śródmieście"
+  },
+  {
+   "name": "Global Estate Found OÜ",
+   "aliases": [
+    "investo.tech"
+   ],
+   "reason": "Zawiadomienie z art. 287 ust. 1 ustawy o funduszach inwestycyjnych. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce KRS 0000303214",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "GlobalMaxis",
+   "aliases": [
+    "globalmaxis.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Krakowie"
+  },
+  {
+   "name": "GO RISE MARKETS",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Gold Team FX",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 869136",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Golden Hill Corporate",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w związku z art. 69 ust. 2 pkt 2 i 5 ustawy z dnia 29 lipca 2005 roku o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000726013",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "goldflame.com",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 4 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Golub GetHouse",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000345746",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Good Investments LTD; Good Solution Investments",
+   "aliases": [
+    "kanga.exchange"
+   ],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmioty nie są zarejestrowane w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Goodfinn",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000533835",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Grand Marshall",
+   "aliases": [
+    "grandtrade.exchange"
+   ],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmioty nie są zarejestrowane w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Grand Nova",
+   "aliases": [
+    "grandtrade.exchange",
+    "londontrade.exchange",
+    "swisstrade.exchange"
+   ],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmioty nie są zarejestrowane w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "granitemark.net",
+   "aliases": [
+    "granitemark.pro",
+    "multi-stox.com",
+    "multistox.com",
+    "trd.granitemark.net",
+    "trd.granitermark.pro"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Grant Ubezpieczenia",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 89 ust. 1 pkt 1 ustawy o dystrybucji ubezpieczeń. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000865665",
+   "prosecutor": "Prokuratura Rejonowa w Śremie"
+  },
+  {
+   "name": "Great Private Commercial Brokers",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 4 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Great Private Equity",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 4 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000571985",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Green Trade Capital",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000629979",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Greenfield Investment",
+   "aliases": [
+    "greenfieldinvestment.co.uk"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmioty nie są zarejestrowane w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "GryfBank SA Adam Karaczun",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 2 w zw. z art. 171 ust. 3 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 8581688596",
+   "prosecutor": "Prokuratura Rejonowa w Gryfinie"
+  },
+  {
+   "name": "Grzegorz Konstanty T.–Z",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 5 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Grzegorz Łabiński",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 9121768561",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "GT Solar",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 3 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000814443",
+   "prosecutor": "Prokuratura Okręgowa w Poznaniu"
+  },
+  {
+   "name": "GTD Market",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000589194",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "GW Global solutions",
+   "aliases": [
+    "ezcfds.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Łodzi"
+  },
+  {
+   "name": "Hala Tech SA",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 w zw. z art. 117f ust. 2 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000620067 NIP 7811928981",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Head Asset Solutions",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000608646",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Heba Tech",
+   "aliases": [
+    "chartrize-trade.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Helena Knapczyk-Trzmielewska CFO 24",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 1 i ust. 2 pkt 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6771668064",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Helix Capital Investments",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Kielcach"
+  },
+  {
+   "name": "Holsmal Bank",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 i 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Poznaniu"
+  },
+  {
+   "name": "Homepay",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 i art. 151 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000406590",
+   "prosecutor": "Prokuratura Rejonowa Warszawa-Wola (sprawa przekazana do Prokuratury Okręgowej w Warszawie)"
+  },
+  {
+   "name": "Horizon Group Consulting",
+   "aliases": [
+    "horizongroupconsulting.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie są zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Horyzont-In",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 89 ust. 1 pkt 1 ustawy o dystrybucji ubezpieczeń. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000521704",
+   "prosecutor": "Prokuratura Rejonowa w Tomaszowie Lubelskim"
+  },
+  {
+   "name": "Horyzont-In Sławomir Wojtas",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 89 ust. 1 pkt 1 ustawy o dystrybucji ubezpieczeń. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 9211270451",
+   "prosecutor": "Prokuratura Rejonowa w Tomaszowie Lubelskim"
+  },
+  {
+   "name": "HossaFX",
+   "aliases": [
+    "hossafx.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "hub.org",
+   "aliases": [
+    "user.profile-hub.net",
+    "user.profile-hub.org",
+    "wt.profile"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Hudson Hill Trust SA",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 287 ust. 1 ustawy o funduszach inwestycyjnych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 758367",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Idea Bank SA",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 5 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 000026052",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Idea Invest",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000723170",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Idea Online",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 89 ust. 1 pkt 4 w związku z art. 4 ust. 1 pkt 1 ustawy o dystrybucji ubezpieczeń. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000416276",
+   "prosecutor": "Prokuratura Rejonowa Warszawa Śródmieście-Północ"
+  },
+  {
+   "name": "Ideal Trade",
+   "aliases": [
+    "idealtrade.co"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "IDI Alternatywna Spółka Inwestycyjna",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 i 3 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000930300",
+   "prosecutor": "Prokuratura Okręgowa w Katowicach"
+  },
+  {
+   "name": "IGM Holdings",
+   "aliases": [
+    "24trading.co",
+    "astrahorizon.com",
+    "btccapitalgroup.com",
+    "centogx.com",
+    "everestmarkets.com",
+    "finomarkets.com",
+    "fxpoint.co",
+    "igmholdings.com",
+    "quantummarket.net",
+    "yorkbtc.com",
+    "yorkpro.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmioty nie są zarejestrowane w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "IL Trade",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000573293",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Impressive Areas",
+   "aliases": [
+    "impressivearea.com",
+    "impressiveareas.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Incandecent Consulting",
+   "aliases": [
+    "capartners.ltd",
+    "capartners.world",
+    "cappartners.ltd"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Incendiary Group",
+   "aliases": [
+    "influxfinance.pro",
+    "majortrade.co",
+    "majortrade.pro",
+    "majortrade.world",
+    "meteortrade.co",
+    "meteortrade.pro",
+    "primecapital.pro",
+    "trade-union.pro"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmioty nie są zarejestrowane w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Infinity4X",
+   "aliases": [
+    "internetowejwww.infinity4x.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Ingensum",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000373781",
+   "prosecutor": "Prokuratura Rejonowa Warszawa-Mokotów w Warszawie"
+  },
+  {
+   "name": "Initium Maciej Chodyna",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 5541864571",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Insurance Link",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 47 oraz art. 48 ustawy o pośrednictwie ubezpieczeniowym. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000669690",
+   "prosecutor": "Prokuratura Rejonowa Warszawa-Praga Południe"
+  },
+  {
+   "name": "Integral 2DJ",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000544334",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Intellect Bank",
+   "aliases": [
+    "bi-internetowe.com"
+   ],
+   "reason": "Zawiadomienie o podejrzeniu popełnienia przestępstwa określonego z art. 171 ust. 1 i 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Intenfix",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Interfox Commercial",
+   "aliases": [
+    "myinvests.pl",
+    "stockxm.com"
+   ],
+   "reason": "1. Postępowanie w sprawie o czyn z art. 178 w zw. z art. 69 ust. 2 pkt 6 ustawy o obrocie instrumentami finansowymi. W odniesieniu do działalności prowadzonej pod nazwą wskazaną w pkt 1 zawiadomienie zostało złożone przez UKNF. </br></br> W zakresie pkt 2 Prokurator Prokuratury Okręgowej w Warszawie",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "International Market Service Board",
+   "aliases": [
+    "im-sb.com"
+   ],
+   "reason": "Zawiadomienie z art.178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "International Payments 5000",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "International Transfer Arkadiusz Radwański",
+   "aliases": [
+    "Intransfer24"
+   ],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6871869247",
+   "prosecutor": "Prokuratura Rejonowa Kraków-Podgórze"
+  },
+  {
+   "name": "Invest Kingdom",
+   "aliases": [
+    "investkingdom.com",
+    "investkingdom.net"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Invest Private Consulting Damian Pietrzak",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 7712364050",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "investing-unity.biz",
+   "aliases": [
+    "investing-unity.com",
+    "investingunity.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "investingops.com",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Investment Boutique Poland",
+   "aliases": [
+    "investment-boutique.pl"
+   ],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Investo Kancelaria Inwestycyjna",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1, 4, 5 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000414890",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "investpark.biz",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000650778",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "IQ Global Evolution",
+   "aliases": [
+    "marketpluse.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i pkt 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złozone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Iron Eagle",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000559035",
+   "prosecutor": "Prokuratura Okręgowa w Kielcach"
+  },
+  {
+   "name": "IWISHER",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 3 w zw. z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000550086",
+   "prosecutor": "Prokuratura Rejonowa w Lublinie"
+  },
+  {
+   "name": "Jacek Gess",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 5262480268",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Janvest Capital 4",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 i 3 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000803545",
+   "prosecutor": "Prokuratura Okręgowa w Toruniu"
+  },
+  {
+   "name": "Jax Pay",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000419059",
+   "prosecutor": "Prokuratura Rejonowa Warszawa-Ursynów w Warszawie"
+  },
+  {
+   "name": "JDP Group",
+   "aliases": [
+    "sureinvest.org"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Jet Capitals",
+   "aliases": [
+    "jetcapitals.com"
+   ],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "JHG Group",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000708259",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Joanna Ochman",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "REGON 385028980",
+   "prosecutor": "Dolnośląski Wydział Zamiejscowy Departamentu ds. Przestępczości Zorganizowanej i Korupcji Prokuratury Krajowej we Wrocławiu"
+  },
+  {
+   "name": "JonGroce",
+   "aliases": [
+    "agricoletrade.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2,4,5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "Lokalny rejestr spółek - 24827 IBC 2018",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Joshua Consulting",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Kamil Kulig",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6842455879",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Kamil Pudłowski Usługi finansowe",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 7322140638 REGON 387409858",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Kancelaria Doradcza Piotr Popławski",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6971011127",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Kancelaria Finansowa AWB",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000196754",
+   "prosecutor": "Prokuratura Rejonowa w Środzie Wielkopolskiej"
+  },
+  {
+   "name": "Kancelaria Finansowa Nikodemus",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "NIP 9670625646",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Kancelaria Finansowa Pyffel & Partners",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000319529",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Kancelaria Onepoint",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000444327",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Kancelaria Prawno-Egzekucyjna „Dusi Grosz”",
+   "aliases": [
+    "Dusi Grosz"
+   ],
+   "reason": "Zawiadomienie z art. 296 ust. 1 ustawy o funduszach inwestycyjnych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000965901",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Kancelaria Twój Majątek",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000603073",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Kapitałowy Fundusz Pożyczkowy",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000572140",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Kazmierczak Dariusz Ventus",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 5891045922",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "KFG Leasing",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000833322",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "KFG SA",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000795490",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "KLIK-24",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "-",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Kraj Maklerów",
+   "aliases": [
+    "kraj-m.com",
+    "kraj-maklerow.com",
+    "tbg-lmtd.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "kredytnadowolnycel.pl",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 59i ustawy o kredycie konsumenckim. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Rejonowa Warszawa-Śródmieście"
+  },
+  {
+   "name": "kredyty-bank.pl",
+   "aliases": [
+    "kredytybank.com"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Rejonowa Białystok-Północ"
+  },
+  {
+   "name": "Krisimarks Eood",
+   "aliases": [
+    "starmarkets.io"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Labor Poland",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000491246",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Lamelle Financial Consultants",
+   "aliases": [
+    "Lamelle Financial",
+    "lamellefinancialconsultants.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Lasota Solutions Łukasz Lasota",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 7491948426 REGON: 520093594",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Level Up Finance",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000474352",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "LeverageSix",
+   "aliases": [
+    "leveragesix.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 4 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Libellium",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000722276 NIP 5213817408",
+   "prosecutor": "Prokuratura Rejonowa Warszawa Śródmieście-Północ w Warszawie"
+  },
+  {
+   "name": "Lion's House Investments Banking",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 5252694022",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Lite Gap",
+   "aliases": [
+    "litegap.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "LoanMe",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "1. KRS 0000399383 2. KRS 0000544100 3. KRS 0000874075 4. KRS 0000896090",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Logoscript",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 000068553",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "lokaty-inwestycje.com.pl",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie (postępowanie zostało przekazane do Prokuratury Rejonowej Warszawa Mokotów)"
+  },
+  {
+   "name": "Lumin Trust Bank",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Rejonowa Warszawa–Śródmieście"
+  },
+  {
+   "name": "LV Grow Markets",
+   "aliases": [
+    "lvgrowmarkets.com"
+   ],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "Podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Magdalena Sałata Beauty&SPA",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 1132521021",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Makler Company Sebastian Toczek",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 7732373968",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Mane Marketing",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000595602",
+   "prosecutor": "Prokuratura Krajowa"
+  },
+  {
+   "name": "Manfradytrade",
+   "aliases": [
+    "manfradytrade.com",
+    "manfreditrade.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Mango Group",
+   "aliases": [
+    "x-fortunes.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2, 4 i 5 ustawy o obrocie. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Marcus Invest",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000522795",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Marek Grabowski FX Zone",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "NIP 9581476452",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Marek Roszczak",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6991736230 REGON: 300176706",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Marek Szymkowiak \"Sator",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 57 w zw. z art. 38 ust. 2 pkt 2 i 4 w zw. z art. 37 ust 1 ustawy z dnia 26 października 2000 r. o giełdach towarowych. Zawiadomienie złożone przez UKNF.",
+   "ids": "REGON 331251088",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Margin Elite",
+   "aliases": [
+    "marginelite.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Mariusz Szafraniec Firma Wielobranżowa \"SOFTMAR",
+   "aliases": [
+    "SOFTMAR"
+   ],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6631651514 REGON 240112575",
+   "prosecutor": "Prokuratura Rejonowa w Częstochowie"
+  },
+  {
+   "name": "Marketbull",
+   "aliases": [
+    "marketbull.co.uk"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmioty nie są zarejestrowane w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "marketcfd.com",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Marketlin",
+   "aliases": [
+    "fenix-funds.pro"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 4 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "MarketOnUs",
+   "aliases": [
+    "fxonus.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2, 4 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Marketrip",
+   "aliases": [
+    "marketrip.co",
+    "marketrip.com",
+    "marketrip.site"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Markets Expert",
+   "aliases": [
+    "markets-expert.com",
+    "marketsxpert.co",
+    "marketsxpert.com",
+    "mktsxprt.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie (sprawa przeniesiona do Prokuratury Rejonowej Warszawa-Mokotów)"
+  },
+  {
+   "name": "Marshal Lion Consulting",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 i 3 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000581414",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Marshall Advanced Innovation",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Marshall Software",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Mart Diamonds Dystrybucja",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 i 3 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000598990",
+   "prosecutor": "Prokuratura Okręgowa w Katowicach"
+  },
+  {
+   "name": "Mart Diamonds SA",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000510690",
+   "prosecutor": "Prokuratura Okręgowa w Katowicach (postępowanie połączone z postępowaniem Oś. Zamiejscowego Prokuratury Okręgowej w Lublinie z siedzibą w Białej Podlaskiej) > (sprawa przekazana do Prokuratury Regionalnej w Lublinie)"
+  },
+  {
+   "name": "Marta Sobańska",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 8842369170 REGON 891429121",
+   "prosecutor": "Prokuratura Rejonowa w Świdnicy"
+  },
+  {
+   "name": "Master Class Investments",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000603627",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Maxbit",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Maxi Services",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "MaxtelFx Bank",
+   "aliases": [
+    "maxtelfx.com"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 2 Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "mbiex.net",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "MD Distribution",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 i 3 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Katowicach"
+  },
+  {
+   "name": "Medco Finance",
+   "aliases": [
+    "medcofinance.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Melgreg Services OU",
+   "aliases": [
+    "cryptop-market.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Merkury Finanse Maciej Szczepaniak",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 5262321280",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "MIB 700 administrowana przez Blue Seal",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Miceolution",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Michał Frys Smart Money Network",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 5213219742",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Michał Kowalik",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 8392879237",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Michał Zajączkowski",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 4 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 1181971149",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Militanis Capital",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000567615",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Millerm Finansow",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 i 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Poznaniu"
+  },
+  {
+   "name": "Mizar Profit",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie (sprawa przekazana do Prokuratury Okręgowej w Ostrołęce)"
+  },
+  {
+   "name": "MM Finanse Michał Malinowski",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 7292565303",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Mobilnej Polska Banku SA",
+   "aliases": [
+    "mpbo2.pl"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Rejonowa Lublin-Północ"
+  },
+  {
+   "name": "Mobilum Pay",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000871351",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Mofino",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000603581",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Monero Emilia Biegańska",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000613054 NIP 5581864034",
+   "prosecutor": "Prokuratura Rejonowa w Nakle nad Notecią"
+  },
+  {
+   "name": "Monetivo",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000592145",
+   "prosecutor": "Prokuratura Rejonowa Poznań-Grunwald"
+  },
+  {
+   "name": "Money Coaching",
+   "aliases": [],
+   "reason": "Zawiadomienia o podejrzeniu popełnienia przestępstwa z art. 38 ustawy o finansowaniu społecznościowym dla przedsięwzięć i pomocy kredytobiorcom. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000399097",
+   "prosecutor": "Prokuratura Okręgowa w Świdnicy"
+  },
+  {
+   "name": "MoneyNetInt",
+   "aliases": [
+    "tradereu.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Monfex",
+   "aliases": [
+    "investmarket.info",
+    "monfex.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "msp-lmtd.net",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "MT Capital",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 296 ust. 1 i 2 ustawy o funduszach inwestycyjnych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000615119",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "My Height",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000424373",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "My Paid",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 151 ust. 1 ustawy o usługach płatniczych. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000404168",
+   "prosecutor": "Prokuratura Rejonowa Szczecin-Zachód (sprawa przekazana do Prokuratury Okręgowej w Szczecinie) (sprawa przekazana do Prokuratury Okręgowej w Poznaniu)"
+  },
+  {
+   "name": "My Safe Market",
+   "aliases": [
+    "mysafemarket.com"
+   ],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "Podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "MY-1STEP",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000382534",
+   "prosecutor": "Prokuratura Okręgowa w Częstochowie"
+  },
+  {
+   "name": "MyProfitLive TRADING",
+   "aliases": [
+    "myprofitlive.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Nekstra",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Nescom Polska",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000550956",
+   "prosecutor": "Prokuratura Krajowa"
+  },
+  {
+   "name": "Net Kantor",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 3 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000804157",
+   "prosecutor": "Prokuratura Okręgowa w Poznaniu"
+  },
+  {
+   "name": "Netglobalit",
+   "aliases": [
+    "netglobalit.com",
+    "trade.netglobalit.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Netmore",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000575952",
+   "prosecutor": "Prokuratura Krajowa"
+  },
+  {
+   "name": "Netwide Invest SA",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000393954",
+   "prosecutor": "Prokuratura Krajowa"
+  },
+  {
+   "name": "Nevonet",
+   "aliases": [
+    "nevbit.com"
+   ],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "1. KRS 0000502069 2. Company no. 11903929 - https://beta.companieshouse.gov.uk",
+   "prosecutor": "Prokuratura Okręgowa w Gdańsku"
+  },
+  {
+   "name": "New Hold AG",
+   "aliases": [
+    "newhold.net",
+    "newhold.pro"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Next Trade",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie (postępowanie dołączone do postępowania Podkarpackiego Wydziału Zamiejscowego Departamentu do Spraw Przestępczości Zorganizowanej i Korupcji Prokuratury Krajowej w Rzeszowie)"
+  },
+  {
+   "name": "Nine Ventures",
+   "aliases": [
+    "nine-ventures.com",
+    "nine-ventures.net",
+    "nine-ventures.org"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Niro Trade",
+   "aliases": [
+    "nirotrade.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie (sprawa przekazana do Prokuratury Okręgowej w Łodzi)"
+  },
+  {
+   "name": "Noble Brothers",
+   "aliases": [
+    "tradereu.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000603971",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Noble Global Investments",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 79 ust. 2a ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000619562",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Nostra AI Investment",
+   "aliases": [
+    "nai-investment.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Nova Giełda",
+   "aliases": [
+    "gieldain.pl",
+    "novagielda.pl"
+   ],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000556560",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Nova Giełda Inwestycje",
+   "aliases": [
+    "gieldain.pl"
+   ],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000596730",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Obligacje Społeczne Prosta SA",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000923860",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Obsug Krtarnowk SAS",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 59h ustawy o kredycie konsumenckim. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Poznaniu"
+  },
+  {
+   "name": "Oliver Harbour",
+   "aliases": [
+    "stocklinity.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Olympus Holding",
+   "aliases": [
+    "olympusholding.co"
+   ],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "OMC Markets",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Opole Bank Poland",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 oraz 2 ustawy Prawo bankowe. UKNF złożył zawiadomienie o podejrzeniu popełnienia przestępstwa.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "P.H.U. „RachNet” Jerzy Pucek",
+   "aliases": [
+    "RachNet"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 9271035268",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "P.U.H. „NOBILES 2” S.C. ZAWISZA ADAM",
+   "aliases": [
+    "Pożyczkoposiadacz",
+    "Pro-Zysk"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "NIP 6462494850",
+   "prosecutor": "Prokuratura Okręgowa w Katowicach"
+  },
+  {
+   "name": "Palo Market",
+   "aliases": [
+    "palomarket.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Pareto Invest",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000351038",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Patrycja Kojder-Orent TANIA KASA",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 5961093324",
+   "prosecutor": "Prokuratura Rejonowa w Międzyrzeczu (sprawa przekazana do Prokuratury Okręgowej w Gorzowie Wielkopolskim)"
+  },
+  {
+   "name": "Paulina Ruszkowska",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 1181950756",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Paweł Michałowski",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 8821769289 REGON: 020693565",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Payholding International",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS: 0000760715 REGON: 381808333 NIP: 8992853499",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "PAYHOST Dominik Drosiński",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP: 8322089694 REGON: 520273824",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Paynet 24",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 3 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000779070",
+   "prosecutor": "Prokuratura Okręgowa w Poznaniu"
+  },
+  {
+   "name": "pginwest.pl",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. W odniesieniu do działalności prowadzonej pod nazwą wskazaną w pkt 1 zawiadomienie zostało złożone przez UKNF. Prokurator Okręgowy na podstawie art. 6b ust. 6 ustawy o nadzorze nad rynkiem finansowym zawiadomił KNF o objęciu tym po",
+   "ids": "1. brak danych 2. NIP 9720494383",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Philson Spółdzielnia Inwestycyjna",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 287 ustawy o funduszach inwestycyjnych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000561816",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie (postępowanie połączone z postępowaniem prowadzonym przez Prokuraturę Okręgową w Poznaniu)"
+  },
+  {
+   "name": "PHU Sigma Wnętrzak Paweł",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "REGON 072822890",
+   "prosecutor": "Dolnośląski Wydział Zamiejscowy Departamentu ds. Przestępczości Zorganizowanej i Korupcji Prokuratury Krajowej we Wrocławiu"
+  },
+  {
+   "name": "Piotr Baranik Agencja Finansowo-Ubezpieczeniowa",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6771642739",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Piotr Mysza",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 4 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6342715248",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Piotr Sałata",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 4960181907",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Pix Point Consulting",
+   "aliases": [
+    "pixpalpro.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmioty nie są zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Platformy Vexchange i Venture Xchange",
+   "aliases": [
+    "venturesexchanges.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Platynowe Inwestycje SA",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 99 ust. 1 pkt 1 ustawy o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000126288",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Play Kantor",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 3 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000839373",
+   "prosecutor": "Prokuratura Okręgowa w Poznaniu"
+  },
+  {
+   "name": "Podstrony w ramach domeny https://focusnews365.com/",
+   "aliases": [
+    "focusnews365.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Podstrony w ramach domeny https://news24zoom.com/",
+   "aliases": [
+    "news24zoom.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Podziemny System Bankowości",
+   "aliases": [
+    "volthan.com"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Rejonowa Warszawa Śródmieście"
+  },
+  {
+   "name": "Polins",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 89 ust. 2 w zw. z art. 89 ust.1 pkt 1 ustawy o dystrybucji ubezpieczeń. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000588978",
+   "prosecutor": "Prokuratura Okręgowa w Łodzi (sprawa przekazana do Prokuratury Rejonowej w Kutnie)"
+  },
+  {
+   "name": "Polski Dom Finansowy Piotr Pyczak",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. W odniesieniu do działalności prowadzonej pod nazwą wskazaną w pkt 1 zawiadomienie zostało złożone przez UKNF. Prokurator Okręgowy na podstawie art. 6b ust. 6 ustawy o nadzorze nad rynkiem finansowym zawiadomił KNF o objęciu tym po",
+   "ids": "1. brak danych 2. NIP 9720494383",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Polski Holding Inwestycyjny SA",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000526768",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Pozabankowe Centrum Finansowe",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000293707",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Pośrednictwo Finansowe \"Kredyty-Chwilówki\"",
+   "aliases": [
+    "Kredyty-Chwilówki"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000293981",
+   "prosecutor": "Prokuratura Rejonowa w Tychach (sprawa przekazana do Prokuratury Okręgowej w Katowicach)"
+  },
+  {
+   "name": "Pośrednictwo Finansowe Kreditor Piotr Juncewicz",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 7642023733",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Pośrednictwo Ubezpieczeniowe Anna Ciesielska",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 5992330587",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Pośrednictwo Ubezpieczeniowe Marlena Krześniak",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 89 ust. 1 pkt 4 i art. 90 ust. 1 ustawy o dystrybucji ubezpieczeń. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 9291010604",
+   "prosecutor": "Prokuratura Rejonowa dla Wrocławia Krzyki-Zachód we Wrocławiu (sprawa została przekazana do Prokuratury Rejonowej w Zielonej Górze)"
+  },
+  {
+   "name": "Pośrednictwo Ubezpieczeniowo-Finansowe Maciej Strzelichowski",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6281053852",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Pracownia Finansowa",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 287 ustawy o funduszach inwestycyjnych. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot. Zawiadomienie z art. 287 ustawy o funduszach inwestycyjnych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000488555",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Pracownia Nowych Technologii",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 287 ustawy o funduszach inwestycyjnych. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000664223",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "PRBS Gestion Group",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 4, 5 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Prefa Group SA",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 99 ust. 1 pkt 2 w zw. z art. 37b ust. 1 ustawy o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000490390 NIP 8971795331",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Premium Investment Services",
+   "aliases": [
+    "premiuminvestclub.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2, 3, 4 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Premium Personal Finance",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000482872",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Pride Inwestycje Kapitałowe",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000552230",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Prime Capital Credit Union Investment Bank",
+   "aliases": [
+    "primecapitaleuco.sbs"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Rejonowa Warszawa–Śródmieście"
+  },
+  {
+   "name": "Prime Oakmont",
+   "aliases": [
+    "primeoakmont.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmioty nie są zarejestrowane w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "primeu.net",
+   "aliases": [
+    "primeu.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmioty nie są zarejestrowane w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Profit Doradcy Finansowi",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000312333",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "PROMOTOR-FINANSE",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000383409",
+   "prosecutor": "Prokuratura Okręgowa we Wrocławiu"
+  },
+  {
+   "name": "prosperity-fs.com",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Provema",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000540323",
+   "prosecutor": "Prokuratura Okręgowa w Katowicach"
+  },
+  {
+   "name": "Provema Capital",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000806971",
+   "prosecutor": "Prokuratura Okręgowa w Katowicach"
+  },
+  {
+   "name": "Prowadzący",
+   "aliases": [
+    "capital-trade.eu",
+    "fenixsecurities.org",
+    "platform.vitacapitals.pro",
+    "vitacapitals.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "PRV Jakub Kołtuniak",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 1231104786",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Przedsiębiorstwo Usługowo-Handlowe \"PI\" Piotr Pisarek",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 5361146130",
+   "prosecutor": "Prokuratura Okręgowa w Ostrowie Wlkp."
+  },
+  {
+   "name": "Pulse Investments",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Quantum Consulting",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złozone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Quantumlux Group",
+   "aliases": [
+    "quantumluksgroup.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Questra Holding",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Questra World Global S.L",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Quomarkets",
+   "aliases": [
+    "quomarkets.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "RDP Media",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000634786",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Regium Asset Management AG",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Rejestracja Pojazdów Tomasz Niemiec",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 90 ust. 1 ustawy o dystrybucji ubezpieczeń. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6911698416",
+   "prosecutor": "Prokuratura Rejonowa w Legnicy"
+  },
+  {
+   "name": "relchart.com",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Remitex Solutions",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 w zw. z art. 118 ust. 2 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000871162 NIP 5833412545",
+   "prosecutor": "Prokuratura Rejonowa Gdańsk-Wrzeszcz w Gdańsku"
+  },
+  {
+   "name": "Robert Biernat",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "REGON 240316786",
+   "prosecutor": "Dolnośląski Wydział Zamiejscowy Departamentu ds. Przestępczości Zorganizowanej i Korupcji Prokuratury Krajowej we Wrocławiu"
+  },
+  {
+   "name": "Robert Gess R.P. Invest",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 5262136654",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Rootpay",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000651136",
+   "prosecutor": "Prokuratura Rejonowa w Warszawie"
+  },
+  {
+   "name": "Royal Line",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 3 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000782431",
+   "prosecutor": "Prokuratura Okręgowa w Poznaniu"
+  },
+  {
+   "name": "Royal-Trades",
+   "aliases": [
+    "royal-trades.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmioty nie są zarejestrowane w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "RPDP Robert Paszkowski",
+   "aliases": [
+    "rushpay.pl"
+   ],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych (dotyczy działalności przedsiębiorcy jako biura usług płatniczych, podmiot był wpisany do rejestru biur usług płatniczych od dnia 26 maja 2017 r. do dnia 5 sierpnia 2019 r.) Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 1182105129",
+   "prosecutor": "Prokuratura Rejonowa Warszawa-Ochota w Warszawie"
+  },
+  {
+   "name": "Rud i Batory Kancelaria Finansowa s.c",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 7010372149",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Runwill",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000723273",
+   "prosecutor": "Prokuratura Rejonowa Warszawa Śródmieście-Północ w Warszawie"
+  },
+  {
+   "name": "RXP Trade",
+   "aliases": [
+    "RXP Traders",
+    "RXP Trades",
+    "rxptraders.com",
+    "rxptrades.com"
+   ],
+   "reason": "zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Safe Investment Group",
+   "aliases": [
+    "capital-group.ltd",
+    "capital-group.tech",
+    "rcebanque.com",
+    "rcebanque.tech"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "SanaKo Service",
+   "aliases": [
+    "finvestings.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Save Capital Invest",
+   "aliases": [
+    "grandiscapitaltrade.com",
+    "savecapitalinvest.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmioty nie są zarejestrowane w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Seabreeze Partners",
+   "aliases": [
+    "igfb.one",
+    "invest-flow.io",
+    "investflow.trade",
+    "maxiplus.trade",
+    "profitassist.io",
+    "simpleway.one",
+    "simpleway.trade",
+    "simpleway.world",
+    "tetra-invest.co",
+    "tetra-invest.world",
+    "winmarket.io"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Sebastian Wiedera Doradztwo Finansowe",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 7642392583",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Sekrata",
+   "aliases": [
+    "sekrata.pl"
+   ],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000364664",
+   "prosecutor": "Prokuratura Rejonowa w Piotrkowie Trybunalskim"
+  },
+  {
+   "name": "Sempiternus Polska Grupa Inwestycyjna Dawid Orpych",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6292209269",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Seremar",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000575855",
+   "prosecutor": "Prokuratura Krajowa"
+  },
+  {
+   "name": "Seven Financial Group",
+   "aliases": [
+    "sevenfinancialgroup.com",
+    "trad.sevenfinansialgroup.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Sferis Doradztwo Finansowo-Ubezpieczeniowe Sebastian Kranc",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6181939639",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Share Oracle",
+   "aliases": [
+    "navagates.org",
+    "shift-holdings.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "signalfxoption.com",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Singa Biznes",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 6 w zw. z art. 72 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000641033",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Slovenské podielové družstvo ROD",
+   "aliases": [
+    "Złota Wielka Polska",
+    "Złota Wielka Polska PL"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Rejonowa Warszawa-Śródmieście"
+  },
+  {
+   "name": "Smart Invest Studio",
+   "aliases": [
+    "smartinveststudio.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Smart Trader University",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000528547",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Soft Update",
+   "aliases": [
+    "traderprof.best",
+    "traderprof.biz",
+    "traderprof.blog",
+    "traderprof.club",
+    "traderprof.com",
+    "traderprof.live",
+    "traderprof.online",
+    "traderprof.review",
+    "traderprof.today",
+    "traderprof.website",
+    "traderprof.xyz"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "solidinvest.co",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "SouthBanco",
+   "aliases": [
+    "southbanco.com"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Spot Capital Markets",
+   "aliases": [
+    "nobleoption.com"
+   ],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 w zw. z art. 69 ust. 2 pkt 5 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Społeczne Towarzystwo Inwestycyjne Lew",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000390667",
+   "prosecutor": "Prokuratura Okręgowa w Częstochowie"
+  },
+  {
+   "name": "SPT Media",
+   "aliases": [
+    "thecointrust.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Status Market",
+   "aliases": [
+    "statusmarkets.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "stockxm.com",
+   "aliases": [],
+   "reason": "1. Postępowanie w sprawie o czyn z art. 178 w zw. z art. 69 ust. 2 pkt 6 ustawy o obrocie instrumentami finansowymi. W odniesieniu do działalności prowadzonej pod nazwą wskazaną w pkt 1 zawiadomienie zostało złożone przez UKNF. </br></br> W zakresie pkt 2 Prokurator Prokuratury Okręgowej w Warszawie",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "stonxpro.com",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "SVV Poland",
+   "aliases": [
+    "btcbank.pl"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000972216",
+   "prosecutor": "Prokuratura Rejonowa Warszawa-Śródmieście"
+  },
+  {
+   "name": "swiseinvest.com",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Swiss Credit Support",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 59h ustawy o kredycie konsumenckim. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000552023",
+   "prosecutor": "Prokuratura Okręgowa w Gdańsku"
+  },
+  {
+   "name": "Swissone Group",
+   "aliases": [
+    "lexatrade.com"
+   ],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "swissquategpt.com",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Sylwester Kowalski",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 9512285803",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Sylwester Kąkolewski",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 8741811612 REGON 527890425",
+   "prosecutor": "Prokuratura Rejonowa w Brodnicy"
+  },
+  {
+   "name": "Sylwia Borucka-Kazmierczak Olimpus",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 9211374937",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Sylwia Gurka-Sobieszczańska S.G.S",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 5211289520",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Szarmach Investments",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000908262",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "szybkopodzastaw.pl",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 76 ust. 1 lub ust. 2 ustawy o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Rejonowa Warszawa-Śródmieście w Warszawie"
+  },
+  {
+   "name": "Sławomir Kruk Pośrednictwo Finansowe",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 8571056736",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Tamgacom",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 59i ustawy o kredycie konsumenckim. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Rejonowa Warszawa-Śródmieście w Warszawie"
+  },
+  {
+   "name": "Taurus Investments Wealth Management",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000724254",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Taylor Inwestycja i Handel",
+   "aliases": [
+    "tih-lmtd.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "TC Media",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 287 ustawy o funduszach inwestycyjnych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000982865",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "techsolutionlive.com",
+   "aliases": [
+    "techsolutionlive.net",
+    "trading.techsolutionlive.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Teletrade Polska",
+   "aliases": [
+    "esperio.org",
+    "teletrade-dj.com",
+    "teletrade.eu",
+    "teletrade.org"
+   ],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Tenset",
+   "aliases": [
+    "tenset.io"
+   ],
+   "reason": "Zawiadomienie z art. 287 ustawy o funduszach inwestycyjnych. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmioty nie są zarejestrowane w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "The Pacifica Group",
+   "aliases": [
+    "thepacifica-group.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "The Reserve Bank of Poland",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratury Rejonowej Warszawa-Śródmieście w Warszawie"
+  },
+  {
+   "name": "TigersFM",
+   "aliases": [
+    "tigersfm.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmioty nie są zarejestrowane w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "TJB Trading",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "TNN Finance SA",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000411953",
+   "prosecutor": "Prokuratura Rejonowa w Sosnowcu"
+  },
+  {
+   "name": "Top Forex",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Top Kantor",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 3 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000745488",
+   "prosecutor": "Prokuratura Okręgowa w Poznaniu"
+  },
+  {
+   "name": "topeu.com",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "TOPINVEST Renata Kaczmarek",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 7822088533",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Total Investments",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000418015",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Trademarker Cyprus",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "TRDnavigator https://www.trdnavigator.com/",
+   "aliases": [
+    "trdnavigator.com"
+   ],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Treasury Assistance Przemysław Lisikiewicz",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 9111788450 REGON 365566428",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Treasury Broker",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000877195",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Treasury Maciej Sobków",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 9730866202 REGON 381428814",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "trendinggraphs.com",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "TRS Markets",
+   "aliases": [
+    "trsmarkets.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Tygrysia Maska",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000733149",
+   "prosecutor": "Prokuratura Okręgowa w Toruniu"
+  },
+  {
+   "name": "U Trade",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000535840",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Uinvest",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 3 w zw. z ust. 1 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "ulgaoddlugu.pl",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "1. KRS 0000399383 2. KRS 0000544100 3. KRS 0000874075 4. KRS 0000896090",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Ultimate Financial Solution",
+   "aliases": [
+    "ultimatefinancialsolution.com"
+   ],
+   "reason": "Zawiadomienie z art. 178w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "UNI-CO",
+   "aliases": [
+    "uni-co.io",
+    "uni-co.ltd",
+    "uni-co.org",
+    "uni-co.tech"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Units Capital",
+   "aliases": [
+    "unitscapital.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Universal Markets",
+   "aliases": [
+    "umarkets.com",
+    "umarkets.io",
+    "umarketspro.com"
+   ],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "universe.co.com",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 oraz 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "UnixBroker",
+   "aliases": [
+    "unixbroker.com"
+   ],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowym. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Usługi Finansowe Anna Antkiewicz",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6661524938",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Usługi Finansowe Aurelia Rychlicka",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 9720011580",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Usługi Finansowe Sebastian Kłonowski",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 5252151480",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Usługi Finansowo-Biurowe Elżbieta Znamirowska",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 6721342254 REGON 330523633",
+   "prosecutor": "Prokuratura Rejonowa w Białogardzie"
+  },
+  {
+   "name": "Usługi Konsultingowe Artur Swendrak",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "NIP 7691760207",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie (sprawa przekazana do Prokuratury Okręgowej w Płocku)"
+  },
+  {
+   "name": "Usługi Pośrednictwa Finansowego Maciej Nowak",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 9520011204",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Vantage Global",
+   "aliases": [
+    "klimexcm.com"
+   ],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce KRS 0000867429",
+   "prosecutor": "Prokuratura Okręgowa w Piotrkowie Trybunalskim"
+  },
+  {
+   "name": "Viamarketsgo",
+   "aliases": [
+    "chviamarketsgo.com",
+    "viamarketsgo.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmioty nie są zarejestrowane w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "VIE FINANCE A.E.P.E.Y. SA",
+   "aliases": [
+    "fortissio.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 5 i ust. 4 pkt 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Łodzi"
+  },
+  {
+   "name": "Vintanse Group",
+   "aliases": [
+    "vintanseg.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Violet Earl Asset Management",
+   "aliases": [
+    "violetearl.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 4 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Vortex Assets",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Waluteo",
+   "aliases": [
+    "waluteo.pl"
+   ],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000674256",
+   "prosecutor": "Prokuratura Rejonowa w Zgorzelcu"
+  },
+  {
+   "name": "Walutomat",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 3 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000606019",
+   "prosecutor": "Prokuratura Okręgowa w Poznaniu"
+  },
+  {
+   "name": "Walutonet",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 3 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000791787",
+   "prosecutor": "Prokuratura Okręgowa w Poznaniu"
+  },
+  {
+   "name": "Wantuch Investment",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 296 ust. 1 ustawy o funduszach inwestycyjnych. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Warsaw Asset House",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000619101",
+   "prosecutor": "Prokuratura Regionalna w Warszawie"
+  },
+  {
+   "name": "Wellbe NB Aliance",
+   "aliases": [
+    "metastocks.in",
+    "metastocks.org"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 1 oraz ust. 2 pkt 2, 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "WGT SA",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 000075360",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Whalestep",
+   "aliases": [
+    "cfd.whalestep.net",
+    "cfd.whalestep.org",
+    "whalestep.co.uk",
+    "whalestep.org"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "WiseBanc",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 178 ustawy o obrocie instrumentami finansowymi. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Witold Witczak firma FACTOR",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 1 w zw. z ust. 3 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 7721398060",
+   "prosecutor": "Prokuratura Okręgowa w Piotrkowie Trybunalskim"
+  },
+  {
+   "name": "WIWN.PL Orzechowski spółka komandytowa",
+   "aliases": [
+    "wiwn.pl"
+   ],
+   "reason": "Zawiadomienie z art. 296 ust. 1 ustawy o funduszach inwestycyjnych. Zawiadomienie złożone przez UKNF.",
+   "ids": "KRS 0000602924",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Wojciech Ciesielski",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 4 i 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 8882704189",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Wolbórz Bank Polska",
+   "aliases": [
+    "wolborzb.com.pl"
+   ],
+   "reason": "Zawiadomienie z art. 171 ust. 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmioty nie są zarejestrowane w Polsce",
+   "prosecutor": "Prokuratura Rejonowa w Gorzowie Wielkopolskim"
+  },
+  {
+   "name": "Wolfs Fundusz Private Equity SA",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 i 3 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "KRS 0000618128",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie (sprawa przekazanado Prokuratury Okręgowej w Koszalinie)"
+  },
+  {
+   "name": "Wolkaz Obsug SAS",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 59h ustawy o kredycie konsumenckim. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Poznaniu"
+  },
+  {
+   "name": "Wurmie",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 150 ust. 1 ustawy o usługach płatniczych. Zawiadomienie złożone przez UKNF",
+   "ids": "KRS 0000699291",
+   "prosecutor": "Prokuratura Rejonowa Warszawa-Śródmieście w Warszawie"
+  },
+  {
+   "name": "www.mit-ic.net i www.mit-ic.com",
+   "aliases": [
+    "mit-ic.com",
+    "mit-ic.net"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "www.rivafinancialsystems.com i www.blueprintglobalpartners.com",
+   "aliases": [
+    "blueprintglobalpartners.com",
+    "rivafinancialsystems.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 1 oraz ust. 2 pkt 5 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "XL Serwis",
+   "aliases": [],
+   "reason": "Postępowanie w sprawie o czyn z art. 171 ust. 1 ustawy Prawo bankowe. Przewodniczący KNF przystąpił do postępowania zainicjowanego przez inny podmiot.",
+   "ids": "1. KRS 0000399383 2. KRS 0000544100 3. KRS 0000874075 4. KRS 0000896090",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Xvector",
+   "aliases": [
+    "ezcfds.com"
+   ],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 2 i 3 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "podmiot nie jest zarejestrowany w Polsce",
+   "prosecutor": "Prokuratura Okręgowa w Łodzi"
+  },
+  {
+   "name": "Zen Bank SA",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 171 ust. 2 ustawy Prawo bankowe. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Zenith Partners Alternatywna Spółka Inwestycyjna",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 296 ust. 1 ustawy o funduszach inwestycyjnych. Zawiadomienie złożone przez UKNF.",
+   "ids": "",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  },
+  {
+   "name": "Zuzanna Zwierzchowska",
+   "aliases": [],
+   "reason": "Zawiadomienie z art. 178 w zw. z art. 69 ust. 2 pkt 1 i 6 ustawy o obrocie instrumentami finansowymi. Zawiadomienie złożone przez UKNF.",
+   "ids": "NIP 1182193702 REGON 383301638",
+   "prosecutor": "Prokuratura Okręgowa w Warszawie"
+  }
+ ]
+}

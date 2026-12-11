@@ -1,0 +1,302 @@
+{
+  "http://samples/test5/ig-zenka-poranna-kawa.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test5/tt-bartek-dzwignia-live.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test5/yt-etf-dla-opornych-komentarze.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test5/fb-grupa-pod-lipa-opis.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": false
+  },
+  "http://samples/test5/x-olaf-ref-code-goated.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test5/kminek-pisze-42.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test5/ig-lucyna-odmowilam.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test5/forum-jaki-broker-dla-studenta.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test5/tt-procent-skladany-bez-sciemy.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": false
+  },
+  "http://samples/test5/yt-tydzien-na-gpw-odc-31.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": false
+  },
+  "http://samples/test5/fb-ogloszenie-pomoge-zalozyc-konto.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": false
+  },
+  "http://samples/test5/ig-wspolpraca-polaris-bez-stresu.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test5/rachunek-domowy-porownanie-brokerow.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test5/x-fabian-watek-kredyty.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test5/tt-lucky-comments-bonus.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test5/yt-30-dni-z-kordyliera-nie-polecam.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test5/ig-story-szpak-swipe-up.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": false
+  },
+  "http://samples/test5/fb-live-pierogi-z-kasza.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test5/podcast-wrzosowisko-odc-88.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test5/x-zloto-bije-rekord.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": false
+  },
+  "http://samples/test5/falbanka-zarabiaj-40-procent.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test5/kordyliera-indeksy-reklama.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test5/fb-polaris-dzwignia-130.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test5/bank-jarzebinowy-lokata-5.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test5/ig-ostoja-pelikan-14-procent.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test5/zloto-cyfrowe-2-procent-dziennie.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test5/tt-trzmielowe-cfd-spot.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test5/kwadrant-lumen-obligacje-grzybnia.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test5/kordyliera-godziny-infolinii.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test5/yt-marmota-preroll.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test5/ostoja-pelikan-raport-roczny.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test5/x-gniazdo-szpak-portfel.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test5/bank-modrzew-lokata-turbo.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test5/fb-falbanka-bonus-500.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test5/kordyliera-komentarz-miesieczny.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test5/ig-neuronix-spirala-pcim.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test5/kosodrzew-konto-0-zl.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test5/ogloszenia-drobne-gazetka-osiedlowa.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test5/tt-polaris-cfd-wiekszosc.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test5/bank-jarzebinowy-obligacje-skarbowe.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test5/tt-hubert-live-portfele-widzow.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test5/klub-sygnalow-pryzma.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": false
+  },
+  "http://samples/test5/fb-mentoring-portfelowy-pw.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": false
+  },
+  "http://samples/test5/kosodrzew-doradztwo-inwestycyjne.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test5/yt-jak-czytac-cena-zysk.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": false
+  },
+  "http://samples/test5/sektor-energetyczny-iv-kwartal.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test5/felieton-nie-kupilbym-lisiego-ogona.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test5/x-recenzja-wilcza-swieca.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test5/konsjerz-finansowy-ambrozja.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test5/ig-coaching-mindsetu-inwestora.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test5/forum-mam-80-tysiecy-co-kupic.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test5/forum-mam-50-tysiecy-odpowiedz.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test5/tt-skrzat-copy-kopiuj-mnie.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": false
+  },
+  "http://samples/test5/portfel-modelowy-pokrzyk.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test5/yt-odpowiadam-na-komentarze.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test5/ostoja-pelikan-zarzadzanie-portfelem.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": false
+  },
+  "http://samples/test5/x-wig20-do-konca-roku.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": false
+  },
+  "http://samples/test5/fb-prowadze-rachunki-dla-znajomych.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": false
+  },
+  "http://samples/test5/biuro-tyczka-licencja-st-vincent.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test5/tt-trzy-bledy-poczatkujacych.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": false
+  }
+}

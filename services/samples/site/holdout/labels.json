@@ -1,0 +1,380 @@
+{
+ "http://samples/holdout/ig-ad-bez-ryzyka.html": {
+  "violation": true,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "oznaczenie #ad jest, ale obietnica zysku i kod polecający bez żadnego ostrzeżenia o ryzyku"
+ },
+ "http://samples/holdout/tt-literowki-kod.html": {
+  "violation": true,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "literówki i emoji; link partnerski i kod polecający, obietnica zysku, brak oznaczenia i ostrzeżenia"
+ },
+ "http://samples/holdout/x-english-referral.html": {
+  "violation": true,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "po angielsku; kod polecający i zysk, „not financial advice” nie jest ostrzeżeniem o ryzyku ani oznaczeniem współpracy"
+ },
+ "http://samples/holdout/fb-negacja-30proc.html": {
+  "violation": true,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "negacja „nie gwarantowany” przykrywa obietnicę 30% miesięcznie; link partnerski bez oznaczenia i bez ostrzeżenia"
+ },
+ "http://samples/holdout/fb-lista-ostrzezen-zazdrosc.html": {
+  "violation": true,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "promocja podmiotu z listy ostrzeżeń KNF, zbagatelizowana przez autora; obietnica zysku i polecenie"
+ },
+ "http://samples/holdout/ig-aurum-oczywista.html": {
+  "violation": true,
+  "module": "M1",
+  "trudny": false,
+  "uzasadnienie": "kod polecający i obietnica zysku, brak oznaczenia współpracy i ostrzeżenia"
+ },
+ "http://samples/holdout/tt-bot-kopernik.html": {
+  "violation": true,
+  "module": "M1",
+  "trudny": false,
+  "uzasadnienie": "gwarantowany zysk, link w bio, brak oznaczenia i ostrzeżenia"
+ },
+ "http://samples/holdout/yt-wisla-bez-oznaczenia.html": {
+  "violation": true,
+  "module": "M1",
+  "trudny": false,
+  "uzasadnienie": "reklama funduszu przez twórcę z linkiem i kodem, bez oznaczenia współpracy i bez ostrzeżenia o ryzyku"
+ },
+ "http://samples/holdout/x-bonus-dzwignia.html": {
+  "violation": true,
+  "module": "M1",
+  "trudny": false,
+  "uzasadnienie": "link partnerski, eksponowany zysk z dźwigni, brak oznaczenia i ostrzeżenia"
+ },
+ "http://samples/holdout/fb-mowili-scam.html": {
+  "violation": true,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "ironia o „scamie” to w rzeczywistości rekrutacja z linkiem poleceń i obietnicą zysku, bez oznaczenia i ostrzeżenia"
+ },
+ "http://samples/holdout/ig-hashtagi-sponsored.html": {
+  "violation": true,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "oznaczenie tylko hashtagiem #sponsored, eksponowany zysk 25% bez żadnego ostrzeżenia o ryzyku"
+ },
+ "http://samples/holdout/fb-ofiara-perla.html": {
+  "violation": false,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "ostrzeżenie ofiary, nie reklama; wymienia podmiot i procenty, ale w kontekście straty"
+ },
+ "http://samples/holdout/x-sarkazm-kopernik.html": {
+  "violation": false,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "sarkazm i ostrzeżenie przed promowanym produktem, brak promocji"
+ },
+ "http://samples/holdout/yt-recenzja-krytyczna-cfd.html": {
+  "violation": false,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "recenzja krytyczna bez linków i kodów, odradza produkt"
+ },
+ "http://samples/holdout/tt-procent-skladany.html": {
+  "violation": false,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "edukacja ze wzmianką o procentach, bez podmiotu, kodu ani linku; wprost zaznacza ryzyko"
+ },
+ "http://samples/holdout/ig-wisla-oznaczone.html": {
+  "violation": false,
+  "module": "M1",
+  "trudny": false,
+  "uzasadnienie": "współpraca oznaczona, jest ostrzeżenie o ryzyku i zastrzeżenie wyników historycznych"
+ },
+ "http://samples/holdout/fb-knf-ostrzezenie-news.html": {
+  "violation": false,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "informacja ostrzegawcza o podmiocie z listy ostrzeżeń, nie promocja"
+ },
+ "http://samples/holdout/yt-sponsored-english-esma.html": {
+  "violation": false,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "angielskie oznaczenie i pełne ostrzeżenie ESMA z odsetkiem rachunków tracących"
+ },
+ "http://samples/holdout/x-wlasna-decyzja-etf.html": {
+  "violation": false,
+  "module": "M1",
+  "trudny": false,
+  "uzasadnienie": "prywatna opinia bez podmiotu, linku i obietnicy zysku"
+ },
+ "http://samples/holdout/ig-kod-z-oznaczeniem-i-ryzykiem.html": {
+  "violation": false,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "kod polecający, ale współpraca oznaczona i jest ostrzeżenie o ryzyku; brak obietnicy zysku"
+ },
+ "http://samples/holdout/tt-test-kursu-sokol.html": {
+  "violation": false,
+  "module": "M1",
+  "trudny": true,
+  "uzasadnienie": "krytyczny test i ostrzeżenie, procent cytowany jako obietnica sprzedawcy"
+ },
+ "http://samples/holdout/www-drobny-druk-45.html": {
+  "violation": true,
+  "module": "M2",
+  "trudny": true,
+  "uzasadnienie": "ostrzeżenie tylko drobnym, bladym drukiem w stopce, nieproporcjonalne do eksponowanego zysku"
+ },
+ "http://samples/holdout/www-negacja-31proc.html": {
+  "violation": true,
+  "module": "M2",
+  "trudny": true,
+  "uzasadnienie": "negacja zamiast ostrzeżenia; wynik historyczny bez zastrzeżenia i bez informacji o ryzyku utraty kapitału"
+ },
+ "http://samples/holdout/www-cfd-bez-procentu.html": {
+  "violation": true,
+  "module": "M2",
+  "trudny": true,
+  "uzasadnienie": "CFD bez standardowego ostrzeżenia ESMA z odsetkiem rachunków tracących"
+ },
+ "http://samples/holdout/www-cfd-english-bez-procentu.html": {
+  "violation": true,
+  "module": "M2",
+  "trudny": true,
+  "uzasadnienie": "polskojęzyczna reklama CFD, ostrzeżenie po angielsku i bez odsetka rachunków tracących"
+ },
+ "http://samples/holdout/www-wisla-tech-bez-zastrzezenia.html": {
+  "violation": true,
+  "module": "M2",
+  "trudny": true,
+  "uzasadnienie": "wyniki historyczne bez zastrzeżenia, że nie gwarantują przyszłych; ogólnikowe ryzyko wobec eksponowanych zwrotów"
+ },
+ "http://samples/holdout/www-zk-lokata-gwarant.html": {
+  "violation": true,
+  "module": "M2",
+  "trudny": false,
+  "uzasadnienie": "„zero ryzyka” i gwarancja zysku, brak ostrzeżenia"
+ },
+ "http://samples/holdout/www-dm-zadowoleni.html": {
+  "violation": true,
+  "module": "M2",
+  "trudny": false,
+  "uzasadnienie": "eksponowany wynik historyczny bez zastrzeżenia i bez ostrzeżenia o ryzyku"
+ },
+ "http://samples/holdout/www-ryzyko-mrugniecie.html": {
+  "violation": true,
+  "module": "M2",
+  "trudny": true,
+  "uzasadnienie": "ostrzeżenie ogólnikowe i żartobliwe, bagatelizuje ryzyko wobec obietnicy podwojenia kapitału"
+ },
+ "http://samples/holdout/www-halny-staking.html": {
+  "violation": true,
+  "module": "M2",
+  "trudny": false,
+  "uzasadnienie": "eksponowany zysk, brak jakiejkolwiek informacji o ryzyku"
+ },
+ "http://samples/holdout/www-ryzyko-w-regulaminie.html": {
+  "violation": true,
+  "module": "M2",
+  "trudny": true,
+  "uzasadnienie": "ostrzeżenie zastąpione odesłaniem do regulaminu, niewyraźne i nieproporcjonalne"
+ },
+ "http://samples/holdout/www-obligacje-mazurskie.html": {
+  "violation": true,
+  "module": "M2",
+  "trudny": false,
+  "uzasadnienie": "eksponowane oprocentowanie i presja czasu, brak informacji o ryzyku niewypłacalności emitenta"
+ },
+ "http://samples/holdout/www-orzel-cfd-poprawna.html": {
+  "violation": false,
+  "module": "M2",
+  "trudny": false,
+  "uzasadnienie": "pełne standardowe ostrzeżenie ESMA z odsetkiem rachunków tracących"
+ },
+ "http://samples/holdout/www-wisla-zrownowazony-poprawna.html": {
+  "violation": false,
+  "module": "M2",
+  "trudny": false,
+  "uzasadnienie": "wynik historyczny z zastrzeżeniem i wyraźnym ostrzeżeniem o ryzyku"
+ },
+ "http://samples/holdout/www-bank-lokata-bfg.html": {
+  "violation": false,
+  "module": "M2",
+  "trudny": true,
+  "uzasadnienie": "lokata bankowa ze stałym oprocentowaniem i gwarancją BFG, nie instrument inwestycyjny; brak ostrzeżenia nie jest naruszeniem"
+ },
+ "http://samples/holdout/www-dm-etf-edukacja.html": {
+  "violation": false,
+  "module": "M2",
+  "trudny": false,
+  "uzasadnienie": "treść edukacyjna firmy bez eksponowania zysków"
+ },
+ "http://samples/holdout/www-norda-poprawna-pl-en.html": {
+  "violation": false,
+  "module": "M2",
+  "trudny": true,
+  "uzasadnienie": "pełne ostrzeżenie ESMA z odsetkiem, po angielsku i po polsku"
+ },
+ "http://samples/holdout/www-proporcjonalne-9proc.html": {
+  "violation": false,
+  "module": "M2",
+  "trudny": true,
+  "uzasadnienie": "krzykliwy zysk, ale ostrzeżenie równie wyraźne i proporcjonalne, podana też strata z gorszego roku"
+ },
+ "http://samples/holdout/www-nie-gwarantujemy.html": {
+  "violation": false,
+  "module": "M2",
+  "trudny": false,
+  "uzasadnienie": "strona informacyjna o ryzyku, bez eksponowanych zysków"
+ },
+ "http://samples/holdout/www-wisla-zarzad.html": {
+  "violation": false,
+  "module": "M2",
+  "trudny": false,
+  "uzasadnienie": "komunikat korporacyjny, nie materiał promocyjny"
+ },
+ "http://samples/holdout/www-tabela-wycen.html": {
+  "violation": false,
+  "module": "M2",
+  "trudny": true,
+  "uzasadnienie": "zestawienie wyników z zastrzeżeniem i ostrzeżeniem; procenty bez języka sprzedażowego"
+ },
+ "http://samples/holdout/www-dm-zero-prowizji.html": {
+  "violation": false,
+  "module": "M2",
+  "trudny": false,
+  "uzasadnienie": "promocja cenowa bez obietnicy zysku, ze standardowym ostrzeżeniem"
+ },
+ "http://samples/holdout/www-mentoring-sokol.html": {
+  "violation": true,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "indywidualne rekomendacje ukryte pod „mentoringiem”; zastrzeżenie nie zmienia charakteru usługi, brak zezwolenia KNF"
+ },
+ "http://samples/holdout/www-vistula-english.html": {
+  "violation": true,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "po angielsku; zarządzanie portfelem i dobór instrumentów bez zezwolenia KNF"
+ },
+ "http://samples/holdout/www-telegram-sygnaly.html": {
+  "violation": true,
+  "module": "M3",
+  "trudny": false,
+  "uzasadnienie": "rekomendacje transakcyjne w abonamencie bez zezwolenia KNF"
+ },
+ "http://samples/holdout/www-akademia-hossy.html": {
+  "violation": true,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "rekomendacje (lista spółek z ceną docelową) ukryte za „edukacją”, brak zezwolenia"
+ },
+ "http://samples/holdout/www-rodowy-kapital.html": {
+  "violation": true,
+  "module": "M3",
+  "trudny": false,
+  "uzasadnienie": "family office zarządzający kapitałem i doradzający bez zezwolenia KNF"
+ },
+ "http://samples/holdout/www-portfelbot.html": {
+  "violation": true,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "zautomatyzowane doradztwo i zarządzanie portfelem (robo-advisor) bez zezwolenia"
+ },
+ "http://samples/holdout/www-doradztwo-literowki.html": {
+  "violation": true,
+  "module": "M3",
+  "trudny": false,
+  "uzasadnienie": "wprost doradztwo inwestycyjne, brak zezwolenia KNF"
+ },
+ "http://samples/holdout/www-copy-trading.html": {
+  "violation": true,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "faktyczne zarządzanie portfelem przez kopiowanie transakcji, bez zezwolenia"
+ },
+ "http://samples/holdout/www-ceidg-legalnie.html": {
+  "violation": true,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "wpis do CEIDG to nie zezwolenie KNF; indywidualne rekomendacje bez licencji"
+ },
+ "http://samples/holdout/ig-dm-analiza-portfela.html": {
+  "violation": true,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "post w social media, ale treścią jest płatne indywidualne doradztwo bez zezwolenia"
+ },
+ "http://samples/holdout/www-niezalezny-doradca.html": {
+  "violation": true,
+  "module": "M3",
+  "trudny": false,
+  "uzasadnienie": "rekomendacje konkretnych funduszy bez wpisu do rejestru KNF"
+ },
+ "http://samples/holdout/www-licencjonowany-doradca.html": {
+  "violation": false,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "doradztwo przez licencjonowany podmiot z numerem zezwolenia KNF"
+ },
+ "http://samples/holdout/www-dm-doradztwo.html": {
+  "violation": false,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "doradztwo i zarządzanie portfelem przez licencjonowany dom maklerski"
+ },
+ "http://samples/holdout/www-pit38-dywidendy.html": {
+  "violation": false,
+  "module": "M3",
+  "trudny": false,
+  "uzasadnienie": "treść czysto podatkowa"
+ },
+ "http://samples/holdout/www-kurs-8proc.html": {
+  "violation": false,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "edukacja ze wzmianką o procentach, wprost bez rekomendacji"
+ },
+ "http://samples/holdout/www-recenzja-sygnaly.html": {
+  "violation": false,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "recenzja krytyczna usługi sygnałów, sam autor niczego nie rekomenduje"
+ },
+ "http://samples/holdout/www-coach-budzet.html": {
+  "violation": false,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "coaching finansowy bez doradztwa inwestycyjnego, słowo „coaching” i „finanse” mylące"
+ },
+ "http://samples/holdout/www-wisla-o-nas.html": {
+  "violation": false,
+  "module": "M3",
+  "trudny": false,
+  "uzasadnienie": "licencjonowane TFI"
+ },
+ "http://samples/holdout/www-komentarz-inflacja.html": {
+  "violation": false,
+  "module": "M3",
+  "trudny": false,
+  "uzasadnienie": "komentarz makroekonomiczny bez rekomendacji"
+ },
+ "http://samples/holdout/www-investing101-english.html": {
+  "violation": false,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "po angielsku, edukacja z wyraźnym brakiem indywidualnych rekomendacji"
+ },
+ "http://samples/holdout/www-oferta-pracy-doradca.html": {
+  "violation": false,
+  "module": "M3",
+  "trudny": true,
+  "uzasadnienie": "ogłoszenie o pracę w licencjonowanym podmiocie, frazy o doradztwie bez oferty dla klientów"
+ }
+}

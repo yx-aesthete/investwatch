@@ -1,0 +1,97 @@
+# InvestWatch: cały stos on-premise jedną komendą: docker compose up --build
+name: investwatch
+
+x-env: &env
+  env_file: .env
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    <<: *env
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-investwatch}
+      POSTGRES_USER: ${POSTGRES_USER:-investwatch}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?ustaw POSTGRES_PASSWORD w .env}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-investwatch}"]
+      interval: 3s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      retries: 20
+
+  samples:
+    image: nginx:1.27-alpine
+    volumes:
+      - ./services/samples/site:/usr/share/nginx/html:ro
+      - ./services/samples/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+
+  analyzer:
+    build: ./services/analyzer
+    <<: *env
+    environment:
+      # Ollama działa na hoście (GPU), nigdy w kontenerze; np. OLLAMA_URL=http://host.docker.internal:11434
+      OLLAMA_URL: ${OLLAMA_URL:-}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-gemma3:4b}
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8001/health')"]
+      interval: 5s
+      retries: 20
+
+  api:
+    build: ./services/api
+    <<: *env
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-investwatch}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-investwatch}
+      REDIS_URL: redis://redis:6379/0
+      ANALYZER_URL: http://analyzer:8001
+      LABELS_PATH: /samples/labels.json
+    volumes: [./services/samples/site:/samples:ro]
+    depends_on:
+      postgres: {condition: service_healthy}
+      redis: {condition: service_healthy}
+      analyzer: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 5s
+      retries: 20
+
+  collector:
+    build: ./services/collector
+    <<: *env
+    environment:
+      REDIS_URL: redis://redis:6379/0
+      ANALYZER_URL: http://analyzer:8001
+      API_URL: http://api:8000
+      OBJECTS_DIR: /objects
+    volumes: [objects:/objects]
+    depends_on:
+      api: {condition: service_healthy}
+
+  scheduler:
+    build: ./services/collector
+    command: ["python", "scheduler.py"]
+    <<: *env
+    environment:
+      REDIS_URL: redis://redis:6379/0
+      WATCHLIST: /samples/watchlist.txt
+      INTERVAL_MINUTES: ${INTERVAL_MINUTES:-30}
+    volumes: [./services/samples/site:/samples:ro]
+    depends_on:
+      api: {condition: service_healthy}
+
+  web:
+    build: ./services/web
+    ports: ["${WEB_BIND:-127.0.0.1}:${WEB_PORT:-8088}:80"]
+    depends_on:
+      api: {condition: service_healthy}
+
+volumes:
+  pgdata:
+  objects:

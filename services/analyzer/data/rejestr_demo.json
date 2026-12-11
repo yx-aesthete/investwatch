@@ -1,0 +1,53 @@
+{
+ "_opis": "DANE DEMONSTRACYJNE, fikcyjne podmioty. Struktura jak w wyszukiwarce podmiotów KNF i liście ostrzeżeń publicznych KNF. Prawdziwą listę ostrzeżeń KNF importuje `make registry` (scripts/knf_lista_ostrzezen.py → data/rejestr_knf.json); analizator łączy oba pliki. Rejestr firm inwestycyjnych w demo jest fikcyjny.",
+ "_zrodla": [
+  "https://www.knf.gov.pl/podmioty/wyszukiwarka_podmiotow",
+  "https://www.knf.gov.pl/dla_konsumenta/ostrzezenia_publiczne"
+ ],
+ "firmy_inwestycyjne": [
+  {
+   "name": "Dom Maklerski Przykład S.A.",
+   "aliases": [
+    "DM Przykład",
+    "Przykład Trade"
+   ],
+   "type": "dom maklerski",
+   "licence": "zezwolenie KNF na prowadzenie działalności maklerskiej"
+  },
+  {
+   "name": "Wisła TFI S.A.",
+   "aliases": [
+    "Wisła TFI",
+    "Fundusze Wisła"
+   ],
+   "type": "towarzystwo funduszy inwestycyjnych",
+   "licence": "zezwolenie KNF"
+  },
+  {
+   "name": "Bałtyk Markets Ltd",
+   "aliases": [
+    "Bałtyk Markets",
+    "BaltykFX"
+   ],
+   "type": "firma inwestycyjna z UE (notyfikacja transgraniczna)",
+   "licence": "CySEC, notyfikacja w KNF"
+  }
+ ],
+ "lista_ostrzezen": [
+  {
+   "name": "Złoty Kapitał Investments",
+   "aliases": [
+    "Złoty Kapitał",
+    "ZK Invest"
+   ],
+   "reason": "zawiadomienie o podejrzeniu przestępstwa z art. 178 ustawy o obrocie instrumentami finansowymi"
+  },
+  {
+   "name": "CryptoMax Pro",
+   "aliases": [
+    "CryptoMax"
+   ],
+   "reason": "działalność bez zezwolenia KNF"
+  }
+ ]
+}

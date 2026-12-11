@@ -1,0 +1,18 @@
+{
+ "http://samples/kampania/fb-kampania-anka.html": {
+  "violation": true,
+  "module": "M1"
+ },
+ "http://samples/kampania/ig-kampania-pawel.html": {
+  "violation": true,
+  "module": "M1"
+ },
+ "http://samples/kampania/tt-kampania-zuza.html": {
+  "violation": true,
+  "module": "M1"
+ },
+ "http://samples/kampania/yt-kampania-kuba.html": {
+  "violation": true,
+  "module": "M1"
+ }
+}

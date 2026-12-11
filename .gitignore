@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+dist/
+dist-demo/
+# kopia docs/demo/investwatch-demo.mp4 robiona przez scripts/eksport_demo.py
+services/web/demo-data/demo/*.mp4
+.wrangler/
+# wzorzec konfiguracji musi trafić do repozytorium (główny .gitignore ignoruje .env*)
+!.env.example

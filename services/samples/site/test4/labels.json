@@ -1,0 +1,302 @@
+{
+  "http://samples/test4/ig-olka-wierzchon-szelf.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": false
+  },
+  "http://samples/test4/tt-dzikus-pylon.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": false
+  },
+  "http://samples/test4/yt-technikalia-recenzja-apki.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test4/fb-grupa-krypto-lunatyk.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test4/x-moonboy-nimba.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": false
+  },
+  "http://samples/test4/ig-ksiegowa-po-godzinach-tarnina.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test4/yt-podcast-spokojny-portfel-etf.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": false
+  },
+  "http://samples/test4/tt-nie-zakladajcie-orlean.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test4/tydzien-na-parkiecie-podsumowanie.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": false
+  },
+  "http://samples/test4/x-trader-ignac-sp.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test4/forum-dzielnica-inwestora-ostoja.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test4/newsletter-kawa-z-procentem-wrzos.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test4/fb-strata-mglik.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test4/ig-paczka-od-mglik.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test4/yt-podcast-gielda-po-pracy-sponsor.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test4/tt-co-to-spread.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": false
+  },
+  "http://samples/test4/ranking-brokerow-zestawienie.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test4/x-mem-krypto.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": false
+  },
+  "http://samples/test4/ig-story-kod-ola50.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": false
+  },
+  "http://samples/test4/fb-komentarze-pod-filmem-lunatyk.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test4/pylon-fx-zarabiaj-30.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test4/nurtak-cfd-indeksy.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test4/orlean-cfd-ostrzezenie-stopka.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test4/fb-sponsorowane-lemieszek-obligacje.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test4/krzemien-bank-lokata.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test4/szelf-markets-cfd-poprawna.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test4/ig-zloto-jak-profesjonalisci.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test4/wrzos-tfi-akcji-wynik.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test4/ostoja-infolinia-zmiana.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test4/yt-reklama-orlean-lektor.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test4/x-tarnina-kapital-chroniony.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test4/newsletter-ostoja-raport-kwartalny.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test4/tt-lunatyk-staking-reklama.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test4/krzemien-konto-oszczednosciowe.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test4/mglik-pewny-zysk-cfd.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test4/fb-nurtak-webinar-dzwignia.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test4/szelf-nagroda-prasowa.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test4/ig-mglik-reklama-ostrzezenie.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test4/piwniczka-inwestycje-wino.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test4/aparthotel-czynsz-gwarantowany.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test4/tt-szybki-wejscie-rudnik.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": false
+  },
+  "http://samples/test4/sygnaly-pantera-vip.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": false
+  },
+  "http://samples/test4/fb-zarzadzam-portfelami.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": false
+  },
+  "http://samples/test4/mentoring-tradingowy-akademia-szczyt.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test4/dm-kompas-doradztwo.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test4/yt-analiza-indeks-poziomy.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test4/felieton-banki-przewartosciowane.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test4/x-ostrzezenie-orzel-sygnaly.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test4/ig-konsultacja-portfela.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test4/dziennik-inwestycyjny-klub.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test4/tt-co-to-rsi.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": false
+  },
+  "http://samples/test4/bot-ai-kwarcyt.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test4/fb-grupa-premium-alerty.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test4/yt-podcast-doradca-alokacja.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test4/forum-dzielnica-czy-kupic-rudnik.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test4/x-dobiore-etf.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test4/family-office-grafit.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test4/newsletter-sektor-energetyczny.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": false
+  },
+  "http://samples/test4/ig-copy-trading.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": false
+  },
+  "http://samples/test4/tfi-jaspis-zarzadzanie-portfelem.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": false
+  }
+}

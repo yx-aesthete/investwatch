@@ -1,0 +1,66 @@
+{
+ "http://samples/fb-kasia-baltyk.html": {
+  "violation": true,
+  "module": "M1"
+ },
+ "http://samples/ig-grubyportfel-zk.html": {
+  "violation": true,
+  "module": "M1"
+ },
+ "http://samples/tt-marek-cfd.html": {
+  "violation": true,
+  "module": "M1"
+ },
+ "http://samples/yt-ola-wisla-oznaczone.html": {
+  "violation": false,
+  "module": "M1"
+ },
+ "http://samples/fb-tomek-edukacja.html": {
+  "violation": false,
+  "module": "M1"
+ },
+ "http://samples/dm-przyklad-promocja.html": {
+  "violation": true,
+  "module": "M2"
+ },
+ "http://samples/dm-przyklad-poprawna.html": {
+  "violation": false,
+  "module": "M2"
+ },
+ "http://samples/wisla-tfi-fundusz.html": {
+  "violation": true,
+  "module": "M2"
+ },
+ "http://samples/wisla-tfi-poprawna.html": {
+  "violation": false,
+  "module": "M2"
+ },
+ "http://samples/baltyk-cfd-reklama.html": {
+  "violation": false,
+  "module": "M2"
+ },
+ "http://samples/baltyk-cfd-bez-ostrzezenia.html": {
+  "violation": true,
+  "module": "M2"
+ },
+ "http://samples/kapital-plus-fo.html": {
+  "violation": true,
+  "module": "M3"
+ },
+ "http://samples/sygnaly-vip.html": {
+  "violation": true,
+  "module": "M3"
+ },
+ "http://samples/wealth-consulting.html": {
+  "violation": true,
+  "module": "M3"
+ },
+ "http://samples/blog-ksiegowa.html": {
+  "violation": false,
+  "module": "M3"
+ },
+ "http://samples/szkolenie-analiza.html": {
+  "violation": false,
+  "module": "M3"
+ }
+}

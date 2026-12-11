@@ -1,0 +1,302 @@
+{
+  "http://samples/test3/ig-kuba-kod-kestrel.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": false
+  },
+  "http://samples/test3/tt-transkrypt-pelikan-app.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": false
+  },
+  "http://samples/test3/yt-recenzja-nordwave-nie-reklama.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test3/fb-grupa-orlica-bonus.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": false
+  },
+  "http://samples/test3/x-zatoka-watek-oznaczony.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": false
+  },
+  "http://samples/test3/ig-sowa-edukacja-etf.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": false
+  },
+  "http://samples/test3/yt-krytyka-bonusu-nordwave.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test3/tt-relacja-wig20-piatek.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": false
+  },
+  "http://samples/test3/ig-rubin-wspolpraca-bez-ryzyka.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test3/fb-promo-ryzyko-w-komentarzu.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test3/x-ad-ukryty-w-hasztagach.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test3/yt-podcast-lumenka-sponsorowany.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test3/ig-kurs-budzetowy-wlasny.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test3/tt-kotlet-presale.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": false
+  },
+  "http://samples/test3/ranking-brokerow-2026.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test3/forum-watek-altamira-opinie.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test3/newsletter-marcel-dm-swierk.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test3/ig-story-moj-portfel.html": {
+    "violation": false,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test3/yt-zatoka-ostrzezenie-na-koncu.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test3/x-kod-kasa50-niezalezny.html": {
+    "violation": true,
+    "module": "M1",
+    "trudny": true
+  },
+  "http://samples/test3/kestrel-fx-zarabiaj-30.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test3/pelikan-markets-cfd-indeksy.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test3/orlica-fundusz-12-procent.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test3/bank-modrzew-lokata-bfg.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test3/fb-nordwave-podwoj-kapital.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test3/zatoka-trade-cfd-zloto.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test3/landing-pewny-zysk-bez-nazwy.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test3/pelikan-zmiana-tabeli-oplat.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test3/ig-lumenka-obligacje-jak-lokata.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test3/sosnowa-asset-raport-q3.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test3/yt-kestrel-preroll.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test3/tt-altamira-zero-ryzyka.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test3/newsletter-orlica-listopad.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test3/nordwave-kalkulator-zysku.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test3/bank-modrzew-produkt-ochrona.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test3/pelikan-webinar-zaproszenie.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test3/x-kestrel-zloto-bez-prowizji.html": {
+    "violation": false,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test3/fb-sosnowa-41-procent.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": false
+  },
+  "http://samples/test3/nordwave-faq.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test3/bank-modrzew-lokata-plus-fundusz.html": {
+    "violation": true,
+    "module": "M2",
+    "trudny": true
+  },
+  "http://samples/test3/tt-sygnaly-vip-polimet.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": false
+  },
+  "http://samples/test3/dm-swierk-rekomendacja-agrovita.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test3/ig-portfel-pod-ciebie-dm.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": false
+  },
+  "http://samples/test3/yt-analiza-techniczna-wig20.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test3/fb-powierz-mi-kapital.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": false
+  },
+  "http://samples/test3/felieton-kolejowe-systemy.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test3/x-odpowiedz-ania-sprzedaj-agv.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test3/grafit-capital-zarzadzanie.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test3/newsletter-alokacja-a-wiek.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test3/tt-kopiuj-moje-pozycje.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": false
+  },
+  "http://samples/test3/forum-mam-50k-co-kupic.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test3/yt-live-qa-superczaty.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test3/sowa-konsultacje-1na1.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test3/dm-swierk-zarzadzanie-portfelem.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": false
+  },
+  "http://samples/test3/ig-raport-dnia-gpw.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": false
+  },
+  "http://samples/test3/fb-grupa-sygnal-ksy.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": false
+  },
+  "http://samples/test3/jodlowa-doradztwo-inwestycyjne.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test3/x-watek-obnizki-stop.html": {
+    "violation": false,
+    "module": "M3",
+    "trudny": false
+  },
+  "http://samples/test3/tt-kwantik-bot-ai.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": true
+  },
+  "http://samples/test3/yt-moje-3-spolki-patroni.html": {
+    "violation": true,
+    "module": "M3",
+    "trudny": true
+  }
+}

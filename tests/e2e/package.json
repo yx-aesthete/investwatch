@@ -1,0 +1,8 @@
+{
+  "name": "investwatch-e2e",
+  "private": true,
+  "type": "module",
+  "description": "Testy E2E na działającym stosie (make up): alert na żywo i czysta konsola",
+  "scripts": { "test": "node alert-na-zywo.mjs" },
+  "devDependencies": { "playwright": "1.58.2" }
+}

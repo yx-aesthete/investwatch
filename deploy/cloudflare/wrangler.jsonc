@@ -1,0 +1,11 @@
+// Wersja demonstracyjna InvestWatch na Cloudflare Workers (tylko pliki statyczne, plan darmowy).
+// Budowa: make demo-statyczne (eksport wyników z działającego stosu + vite build z VITE_SNAPSHOT=1).
+{
+  "name": "investwatch-demo",
+  "compatibility_date": "2026-11-01",
+  "routes": [{ "pattern": "investwatch-demo.madejski.it", "custom_domain": true }],
+  "assets": {
+    "directory": "../../dist-demo",
+    "not_found_handling": "single-page-application"
+  }
+}

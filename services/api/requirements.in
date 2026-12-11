@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-socketio
+psycopg[binary]
+psycopg-pool
+redis
+rq
+httpx

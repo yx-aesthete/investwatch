@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>InvestWatch · prezentacja</title>
+<style>
+  @page { size: 1280px 720px; margin: 0; }
+  :root { --ink: #1c2733; --muted: #5f6b7a; --accent: #1f4e8c; --soft: #e8eef7; --red: #c0392b; --red-soft: #fbe9e7; --green: #2e7d4f; --line: #dde3ea; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; color: var(--ink); font-family: "Helvetica Neue", Arial, sans-serif; }
+  .slide { width: 1280px; height: 720px; padding: 56px 72px; position: relative; overflow: hidden; page-break-after: always; display: flex; flex-direction: column; }
+  .slide:last-child { page-break-after: auto; }
+  .kicker { color: var(--accent); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 15px; margin: 0 0 10px; }
+  h1 { font-size: 46px; line-height: 1.12; margin: 0 0 18px; }
+  h2 { font-size: 36px; line-height: 1.15; margin: 0 0 22px; }
+  p, li { font-size: 22px; line-height: 1.45; }
+  ul { margin: 0; padding-left: 26px; } li { margin-bottom: 10px; }
+  .muted { color: var(--muted); }
+  .foot { position: absolute; left: 72px; right: 72px; bottom: 26px; display: flex; justify-content: space-between; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding-top: 8px; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; flex: 1; min-height: 0; }
+  .cols-wide { display: grid; grid-template-columns: 0.9fr 1.4fr; gap: 36px; flex: 1; min-height: 0; align-items: start; }
+  .shot { width: 100%; border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 6px 24px rgba(16,24,40,.12); display: block; }
+  .shot-crop { overflow: hidden; border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 6px 24px rgba(16,24,40,.12); max-height: 500px; }
+  .shot-crop img { width: 100%; display: block; }
+  .big { font-size: 64px; font-weight: 800; color: var(--accent); line-height: 1; }
+  .stat { border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; }
+  .stat p { margin: 6px 0 0; font-size: 18px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .step { background: var(--soft); border-radius: 10px; padding: 22px; }
+  .step b { display: block; color: var(--accent); font-size: 26px; margin-bottom: 8px; }
+  .step p { font-size: 19px; margin: 0; }
+  blockquote { margin: 10px 0; padding: 10px 14px; background: var(--red-soft); border-left: 4px solid var(--red); font-size: 19px; border-radius: 4px; }
+  table { border-collapse: collapse; width: 100%; font-size: 20px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  tr.hl td { background: var(--soft); font-weight: 700; }
+  .arch { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; align-items: stretch; margin: 10px 0 24px; }
+  .box { border: 2px solid var(--accent); border-radius: 10px; padding: 14px; font-size: 17px; line-height: 1.35; background: #fff; }
+  .box b { display: block; font-size: 19px; margin-bottom: 4px; color: var(--accent); }
+  .title-slide { background: linear-gradient(135deg, #1f4e8c 0%, #16365f 100%); color: #fff; justify-content: center; }
+  .title-slide .kicker { color: #b9cbe6; }
+  .title-slide p { color: #dfe8f5; }
+  .logo { width: 72px; height: 72px; border-radius: 14px; background: #fff; color: var(--accent); font-weight: 800; font-size: 30px; display: flex; align-items: center; justify-content: center; margin-bottom: 28px; }
+</style>
+</head>
+<body>
+
+<section class="slide title-slide">
+  <div class="logo">IW</div>
+  <p class="kicker">HackNation 2026 · zadanie #INVESTWATCH · UKNF</p>
+  <h1 style="font-size:64px">InvestWatch</h1>
+  <p style="font-size:28px;max-width:900px">Nadzór reklam usług inwestycyjnych w sieci: lista kontrolna z dowodem przy każdym punkcie, kampanie zamiast pojedynczych postów, notatka do sprawy jednym kliknięciem.</p>
+  <p style="font-size:20px;margin-top:40px">Działa on-premise jedną komendą · otwarty model przez Ollamę · bez zewnętrznych API</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">Problem</p>
+  <h2>Reklam przybywa szybciej, niż analityk zdąży je przeczytać, a każde naruszenie trzeba udowodnić</h2>
+  <div class="grid3" style="margin-top:20px">
+    <div class="step"><b>Skala</b><p>Finfluencerzy, strony i posty na kilku platformach naraz. Ręczny przegląd nie nadąża.</p></div>
+    <div class="step"><b>Dowód</b><p>Do sprawy potrzebny jest konkretny fragment i przepis, nie ogólne „wygląda podejrzanie”.</p></div>
+    <div class="step"><b>Kampanie</b><p>Ten sam scenariusz u wielu „niezależnych” autorów. W pojedynczych postach tego nie widać.</p></div>
+  </div>
+  <p class="muted" style="margin-top:30px">Trzy obszary z zadania: M1 podmioty trzecie (finfluencerzy), M2 informacja o ryzyku, M3 doradztwo bez zezwolenia.</p>
+  <div class="foot"><span>InvestWatch</span><span>2</span></div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Rozwiązanie</p>
+  <h2>Zbierz, sprawdź z dowodem, połącz w sprawę</h2>
+  <div class="grid3">
+    <div class="step"><b>1. Zbierz</b><p>Lista źródeł z harmonogramem, URL albo wklejony transkrypt. Kolejka zadań, rotacja User-Agent i proxy, data publikacji, linki partnerskie, hasztagi.</p></div>
+    <div class="step"><b>2. Sprawdź</b><p>Lista kontrolna M1–M3: werdykt, podstawa prawna i cytat przy każdym punkcie. Prawdziwa lista ostrzeżeń KNF (583 podmioty, z domenami platform). Model Gemma jako druga opinia.</p></div>
+    <div class="step"><b>3. Połącz</b><p>Kampanie: ten sam scenariusz, link lub podmiot u wielu autorów. Alert na żywo, status sprawy, notatka do akt.</p></div>
+  </div>
+  <img class="shot" src="shots/dashboard.png" alt="Dashboard InvestWatch" style="margin-top:26px;height:250px;object-fit:cover;object-position:top">
+  <div class="foot"><span>InvestWatch</span><span>3</span></div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Lista kontrolna z dowodem</p>
+  <div class="cols-wide">
+    <div>
+      <h2>Każdy punkt: werdykt, przepis, cytat</h2>
+      <ul>
+        <li>Podstawa prawna przy każdym wymogu: MiFID II art. 24 ust. 3, rozporządzenie 2017/565 art. 44, decyzja ESMA 2018/796, ustawa o obrocie instrumentami finansowymi.</li>
+        <li><b>Cytat sprawdzany w kodzie:</b> fragmentu, którego nie ma w treści, system nie przyjmie, także od modelu.</li>
+        <li>Model może tylko dołożyć dowód. Nie usunie naruszenia znalezionego przez reguły.</li>
+        <li>Pasek „zyski a ryzyko”: ile tekstu o zarobkach, ile o ryzyku.</li>
+      </ul>
+    </div>
+    <div class="shot-crop"><img src="shots/detal.png" alt="Szczegóły materiału z listą kontrolną"></div>
+  </div>
+  <div class="foot"><span>InvestWatch</span><span>4</span></div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Kampanie</p>
+  <div class="cols-wide">
+    <div>
+      <h2>Cztery posty z czterech platform to jedna sprawa</h2>
+      <ul>
+        <li>Wspólny scenariusz (n-gramy słów), ten sam adres linku partnerskiego bez kodu polecającego, ten sam podmiot.</li>
+        <li>Wspólna fraza jest cytatem z materiału.</li>
+        <li>Od razu widać, że podmiot jest na liście ostrzeżeń KNF.</li>
+        <li>Z materiału przechodzisz do pozostałych autorów kampanii.</li>
+      </ul>
+    </div>
+    <div class="shot-crop"><img src="shots/kampania.png" alt="Panel kampanii"></div>
+  </div>
+  <div class="foot"><span>InvestWatch</span><span>5</span></div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Notatka do sprawy</p>
+  <div class="cols-wide">
+    <div>
+      <h2>Jednym kliknięciem strona do akt</h2>
+      <ul>
+        <li>Naruszenia z cytatem i podstawą prawną.</li>
+        <li>Status podmiotu w rejestrze KNF i na liście ostrzeżeń.</li>
+        <li>Kampania i jej pozostałe materiały.</li>
+        <li>Druk albo PDF z przeglądarki.</li>
+      </ul>
+      <p class="muted">Ocena wspiera analityka. O sprawie decyduje człowiek.</p>
+    </div>
+    <div class="shot-crop"><img src="shots/notatka.png" alt="Notatka do sprawy"></div>
+  </div>
+  <div class="foot"><span>InvestWatch</span><span>6</span></div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Dowód jakości</p>
+  <h2>Mierzymy na zbiorach, których nie widzieliśmy przy budowie</h2>
+  <div class="cols">
+    <table>
+      <tr><th>Zbiór</th><th>Materiałów</th><th>F1 (próg 0,5)</th></tr>
+      <tr><td>uczący (strojony na nim)</td><td>16</td><td>0,95</td></tr>
+      <tr><td>deweloperski (ślepy przy 1. pomiarze: 0,34)</td><td>63</td><td>0,94</td></tr>
+      <tr><td>ślepy 1 (reguły / z modelem)</td><td>45</td><td>0,69 / 0,72</td></tr>
+      <tr><td>ślepy 2 (reguły / z modelem)</td><td>60</td><td>0,71 / 0,76</td></tr>
+      <tr><td>ślepy 3 (reguły / z modelem)</td><td>60</td><td>0,74 / 0,76</td></tr>
+      <tr class="hl"><td>ślepy 4 (reguły / z modelem)</td><td>60</td><td>0,74 / 0,77</td></tr>
+    </table>
+    <div>
+      <div class="stat"><span class="big">0,72–0,77</span><p>F1 z modelem na czterech ślepych zbiorach, każdy od innego autora</p></div>
+      <p style="font-size:19px;margin-top:20px">Zbiory pisali osobni autorzy, którzy nie znali reguł. Wynik jest stabilny między zbiorami. Słabe miejsce nazywamy wprost: doradztwo bez zezwolenia (M3, F1 0,67). Dalsze strojenie reguł już nie pomaga, więc następnym krokiem są etykiety analityków UKNF. Suwak progu w dashboardzie pokazuje FP i FN na żywo.</p>
+    </div>
+  </div>
+  <div class="foot"><span>InvestWatch</span><span>7</span></div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Architektura</p>
+  <h2>Niezależne serwisy, jedna komenda: <code style="font-size:30px">make up</code></h2>
+  <div class="arch">
+    <div class="box"><b>collector</b>Redis + RQ, httpx, rotacja UA i proxy, harmonogram, HTML → JSON</div>
+    <div class="box"><b>analyzer</b>Python: preprocessing, M1 · M2 · M3 (reguły YAML), Gemma przez Ollamę, agregator</div>
+    <div class="box"><b>api</b>FastAPI, Socket.io (alerty), kalibracja, kampanie, statystyki</div>
+    <div class="box"><b>web</b>React + Recharts: filtry, trend, statusy, kampanie, notatka</div>
+    <div class="box"><b>dane</b>Postgres (metadane i wyniki), magazyn surowego HTML</div>
+  </div>
+  <ul>
+    <li>Darmowy model open source lokalnie (Ollama na hoście, GPU). Bez modelu działa na samych regułach.</li>
+    <li>Nowy wymóg albo moduł to edycja pliku YAML z podstawą prawną, nie kodu.</li>
+    <li>Sekrety tylko w <code>.env</code>; pip-audit i npm audit: 0 podatności.</li>
+  </ul>
+  <div class="foot"><span>InvestWatch</span><span>8</span></div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Proces wytwarzania</p>
+  <h2>Specyfikacja, decyzje, testy, przeglądy</h2>
+  <div class="grid3">
+    <div class="stat"><span class="big">6</span><p>decyzji architektury (ADR): serwisy, reguły w YAML, cytat jako dowód, kolejka, protokół pomiaru, kampanie</p></div>
+    <div class="stat"><span class="big">71</span><p>testy automatyczne, w tym testy uogólnienia na tekstach spoza zbiorów</p></div>
+    <div class="stat"><span class="big">4</span><p>niezależne przeglądy kodu z tabelą ustaleń i poprawek (10 wysokich, wszystkie poprawione)</p></div>
+  </div>
+  <p style="margin-top:28px">Kontrakt API przed kodem, protokół pomiaru z jednym ślepym zbiorem, audyt zależności, Conventional Commits. Wszystko w <code>docs/proces/</code>.</p>
+  <div class="foot"><span>InvestWatch</span><span>9</span></div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Wdrożenie w UKNF</p>
+  <h2>Co trzeba, żeby działało na prawdziwych danych</h2>
+  <div class="cols">
+    <ul>
+      <li><b>Lista ostrzeżeń KNF już działa na prawdziwych danych:</b> import ze strony KNF jedną komendą (<code>make registry</code>), z crona. Do podpięcia zostaje rejestr firm inwestycyjnych.</li>
+      <li><b>Wymogi M2:</b> załącznik UKNF wpisany do YAML w miejsce listy opartej na przepisach publicznych.</li>
+      <li><b>Bezpieczeństwo:</b> całość w sieci urzędu, model lokalny, żadne treści nie wychodzą na zewnątrz.</li>
+    </ul>
+    <ul>
+      <li><b>Następne kroki:</b> etykiety analityków UKNF jako nowy ślepy zbiór, wyższa precyzja na trudnych przypadkach.</li>
+      <li>Przy większej skali: MinHash dla kampanii, osobny magazyn obiektów.</li>
+      <li>Kolektory platform społecznościowych z dostępem przez oficjalne API.</li>
+    </ul>
+  </div>
+  <p class="muted" style="font-size:17px">Materiały w demo są fikcyjne, bo próbki UKNF nie były dostępne. Lista ostrzeżeń KNF jest prawdziwa (zrzut z 21.11.2026).</p>
+  <div class="foot"><span>InvestWatch</span><span>10</span></div>
+</section>
+
+</body>
+</html>
